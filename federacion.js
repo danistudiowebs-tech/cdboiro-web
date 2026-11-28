@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-11-28T10:28";
+const ACTUALIZADO = "2026-11-28T18:59";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -3242,7 +3242,7 @@ const EQUIPOS = [
    "CARBALLEDO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001099155_IMG_4110.jpeg",
    "VICTORIA F.C. \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000600738_Victoria_FC.jpg"
   },
-  "descargado": "2026-11-26T15:17"
+  "descargado": "2026-11-28T18:57"
  },
  {
   "id": "juvenil-b",
@@ -3283,13 +3283,24 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "ESCOLA ESTRADA FUTBOL BASE",
-    "pts": 30,
-    "pj": 10,
-    "g": 10,
+    "pts": 33,
+    "pj": 11,
+    "g": 11,
     "e": 0,
     "p": 0,
-    "gf": 41,
-    "gc": 5,
+    "gf": 61,
+    "gc": 6,
+    "propio": false
+   },
+   {
+    "equipo": "E.F. LALIN",
+    "pts": 25,
+    "pj": 11,
+    "g": 8,
+    "e": 1,
+    "p": 2,
+    "gf": 33,
+    "gc": 13,
     "propio": false
    },
    {
@@ -3304,25 +3315,14 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "E.F. LALIN",
-    "pts": 22,
-    "pj": 10,
-    "g": 7,
-    "e": 1,
-    "p": 2,
-    "gf": 29,
-    "gc": 10,
-    "propio": false
-   },
-   {
     "equipo": "C.D. CONXO SANTIAGO \"B\"",
-    "pts": 21,
-    "pj": 10,
-    "g": 6,
+    "pts": 24,
+    "pj": 11,
+    "g": 7,
     "e": 3,
     "p": 1,
-    "gf": 22,
-    "gc": 12,
+    "gf": 24,
+    "gc": 13,
     "propio": false
    },
    {
@@ -3350,12 +3350,12 @@ const EQUIPOS = [
    {
     "equipo": "C.D. ROIS",
     "pts": 17,
-    "pj": 10,
+    "pj": 11,
     "g": 5,
     "e": 2,
-    "p": 3,
-    "gf": 15,
-    "gc": 21,
+    "p": 4,
+    "gf": 18,
+    "gc": 25,
     "propio": false
    },
    {
@@ -3405,45 +3405,45 @@ const EQUIPOS = [
    {
     "equipo": "S.D. XUVENTÚ AGUIÑO",
     "pts": 8,
-    "pj": 10,
+    "pj": 11,
     "g": 2,
     "e": 2,
-    "p": 6,
-    "gf": 11,
-    "gc": 24,
+    "p": 7,
+    "gf": 12,
+    "gc": 26,
+    "propio": false
+   },
+   {
+    "equipo": "C.D. UNION",
+    "pts": 8,
+    "pj": 11,
+    "g": 2,
+    "e": 2,
+    "p": 7,
+    "gf": 17,
+    "gc": 38,
     "propio": false
    },
    {
     "equipo": "C.D. SAR - EXTRAMUNDI",
     "pts": 7,
-    "pj": 10,
+    "pj": 11,
     "g": 2,
     "e": 1,
-    "p": 7,
-    "gf": 15,
-    "gc": 37,
-    "propio": false
-   },
-   {
-    "equipo": "C.D. UNION",
-    "pts": 5,
-    "pj": 10,
-    "g": 1,
-    "e": 2,
-    "p": 7,
-    "gf": 14,
-    "gc": 36,
+    "p": 8,
+    "gf": 17,
+    "gc": 40,
     "propio": false
    },
    {
     "equipo": "BERTAMIRANS F.C. \"B\"",
     "pts": 5,
-    "pj": 10,
+    "pj": 11,
     "g": 1,
     "e": 2,
-    "p": 7,
-    "gf": 17,
-    "gc": 35,
+    "p": 8,
+    "gf": 18,
+    "gc": 55,
     "propio": false
    },
    {
@@ -3750,7 +3750,7 @@ const EQUIPOS = [
    "C.D. COMPAÑÍA DE MARÍA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001661407_ESCUDO.jpg",
    "VICTORIA F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000600738_Victoria_FC.jpg"
   },
-  "descargado": "2026-11-26T23:54"
+  "descargado": "2026-11-28T18:58"
  },
  {
   "id": "juvenil-c",
@@ -3789,6 +3789,28 @@ const EQUIPOS = [
   ],
   "clasificacion": [
    {
+    "equipo": "S.D. ESCLAVITUD",
+    "pts": 27,
+    "pj": 10,
+    "g": 9,
+    "e": 0,
+    "p": 1,
+    "gf": 55,
+    "gc": 8,
+    "propio": false
+   },
+   {
+    "equipo": "ATLETICO OLEIROS",
+    "pts": 27,
+    "pj": 10,
+    "g": 9,
+    "e": 0,
+    "p": 1,
+    "gf": 53,
+    "gc": 12,
+    "propio": false
+   },
+   {
     "equipo": "ACADEMIA NOVA XERACION V.A.",
     "pts": 27,
     "pj": 10,
@@ -3800,36 +3822,14 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "S.D. ESCLAVITUD",
-    "pts": 24,
-    "pj": 9,
-    "g": 8,
-    "e": 0,
-    "p": 1,
-    "gf": 51,
-    "gc": 7,
-    "propio": false
-   },
-   {
-    "equipo": "ATLETICO OLEIROS",
-    "pts": 24,
-    "pj": 9,
-    "g": 8,
-    "e": 0,
-    "p": 1,
-    "gf": 50,
-    "gc": 10,
-    "propio": false
-   },
-   {
     "equipo": "SPORTING LAMPON",
     "pts": 19,
-    "pj": 9,
+    "pj": 10,
     "g": 6,
     "e": 1,
-    "p": 2,
-    "gf": 40,
-    "gc": 16,
+    "p": 3,
+    "gf": 42,
+    "gc": 19,
     "propio": false
    },
    {
@@ -3844,6 +3844,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "C.C.D. TARAGOÑA",
+    "pts": 17,
+    "pj": 11,
+    "g": 5,
+    "e": 2,
+    "p": 4,
+    "gf": 52,
+    "gc": 34,
+    "propio": false
+   },
+   {
     "equipo": "C.F. NOIA \"B\"",
     "pts": 15,
     "pj": 9,
@@ -3855,14 +3866,14 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "C.C.D. TARAGOÑA",
-    "pts": 14,
+    "equipo": "CROCHA BALOMPE C.F.",
+    "pts": 15,
     "pj": 10,
-    "g": 4,
-    "e": 2,
-    "p": 4,
-    "gf": 32,
-    "gc": 34,
+    "g": 5,
+    "e": 0,
+    "p": 5,
+    "gf": 28,
+    "gc": 29,
     "propio": false
    },
    {
@@ -3877,57 +3888,46 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "CROCHA BALOMPE C.F.",
-    "pts": 12,
-    "pj": 9,
-    "g": 4,
-    "e": 0,
-    "p": 5,
-    "gf": 24,
-    "gc": 27,
-    "propio": false
-   },
-   {
     "equipo": "C.D. DODRO",
     "pts": 10,
-    "pj": 9,
+    "pj": 10,
     "g": 3,
     "e": 1,
-    "p": 5,
+    "p": 6,
     "gf": 15,
-    "gc": 21,
+    "gc": 23,
     "propio": false
    },
    {
     "equipo": "C.D. COMPAÑÍA DE MARIA \"B\"",
     "pts": 10,
-    "pj": 9,
+    "pj": 10,
     "g": 3,
     "e": 1,
-    "p": 5,
+    "p": 6,
     "gf": 23,
-    "gc": 33,
+    "gc": 53,
     "propio": false
    },
    {
     "equipo": "E.F.M CONCELLO DE BOIRO \"B\"",
     "pts": 9,
-    "pj": 9,
+    "pj": 10,
     "g": 2,
     "e": 3,
-    "p": 4,
-    "gf": 20,
-    "gc": 18,
+    "p": 5,
+    "gf": 21,
+    "gc": 22,
     "propio": true
    },
    {
     "equipo": "E.D.S. SANTA MARTA",
-    "pts": 3,
-    "pj": 9,
-    "g": 1,
+    "pts": 6,
+    "pj": 10,
+    "g": 2,
     "e": 0,
     "p": 8,
-    "gf": 15,
+    "gf": 17,
     "gc": 47,
     "propio": false
    },
@@ -3945,12 +3945,12 @@ const EQUIPOS = [
    {
     "equipo": "VISTA ALEGRE S.D.",
     "pts": 1,
-    "pj": 9,
+    "pj": 10,
     "g": 0,
     "e": 1,
-    "p": 8,
-    "gf": 10,
-    "gc": 69,
+    "p": 9,
+    "gf": 12,
+    "gc": 73,
     "propio": false
    }
   ],
@@ -4051,7 +4051,7 @@ const EQUIPOS = [
     "hora": "16:00",
     "local": true,
     "rival": "S.D. ESCLAVITUD",
-    "resultado": "",
+    "resultado": "1-4",
     "campo": ""
    },
    {
@@ -4245,7 +4245,7 @@ const EQUIPOS = [
    "AMIO S.D. \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG",
    "C.D. DODRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000888594_escudo_dodro.jpg"
   },
-  "descargado": "2026-11-26T23:54"
+  "descargado": "2026-11-28T18:58"
  },
  {
   "id": "cadete-a",
@@ -8708,12 +8708,12 @@ const EQUIPOS = [
    },
    {
     "equipo": "BERTAMIRANS F.C.",
-    "pts": 15,
-    "pj": 8,
-    "g": 4,
+    "pts": 18,
+    "pj": 9,
+    "g": 5,
     "e": 3,
     "p": 1,
-    "gf": 22,
+    "gf": 27,
     "gc": 16,
     "propio": false
    },
@@ -8730,23 +8730,23 @@ const EQUIPOS = [
    },
    {
     "equipo": "E.F. LALIN",
-    "pts": 10,
-    "pj": 7,
-    "g": 3,
+    "pts": 13,
+    "pj": 8,
+    "g": 4,
     "e": 1,
     "p": 3,
-    "gf": 21,
-    "gc": 21,
+    "gf": 24,
+    "gc": 22,
     "propio": false
    },
    {
     "equipo": "S.R. CALO",
-    "pts": 7,
-    "pj": 7,
-    "g": 2,
+    "pts": 10,
+    "pj": 8,
+    "g": 3,
     "e": 1,
     "p": 4,
-    "gf": 18,
+    "gf": 26,
     "gc": 22,
     "propio": false
    },
@@ -8764,12 +8764,12 @@ const EQUIPOS = [
    {
     "equipo": "E.F.M CONCELLO DE BOIRO",
     "pts": 7,
-    "pj": 7,
+    "pj": 8,
     "g": 2,
     "e": 1,
-    "p": 4,
+    "p": 5,
     "gf": 13,
-    "gc": 31,
+    "gc": 39,
     "propio": true
    },
    {
@@ -8786,23 +8786,23 @@ const EQUIPOS = [
    {
     "equipo": "ESCOLA DE FUTBOL SILLEDA",
     "pts": 3,
-    "pj": 6,
+    "pj": 7,
     "g": 1,
     "e": 0,
-    "p": 5,
-    "gf": 12,
-    "gc": 27,
+    "p": 6,
+    "gf": 13,
+    "gc": 30,
     "propio": false
    },
    {
     "equipo": "C.F. CIRE DE MELIDE",
     "pts": 1,
-    "pj": 6,
+    "pj": 7,
     "g": 0,
     "e": 1,
-    "p": 5,
+    "p": 6,
     "gf": 8,
-    "gc": 35,
+    "gc": 40,
     "propio": false
    },
    {
@@ -8907,7 +8907,7 @@ const EQUIPOS = [
     "hora": "18:00",
     "local": false,
     "rival": "S.R. CALO",
-    "resultado": "",
+    "resultado": "8-0",
     "campo": ""
    },
    {
@@ -9082,7 +9082,7 @@ const EQUIPOS = [
    "ATLETICO FATIMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png",
    "S.D. COMPOSTELA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001010839_logo___copia.jpg"
   },
-  "descargado": "2026-11-26T23:53"
+  "descargado": "2026-11-28T18:58"
  },
  {
   "id": "benjamin-b",
@@ -9150,24 +9150,24 @@ const EQUIPOS = [
    },
    {
     "equipo": "CORDEIRO C.F.",
-    "pts": 9,
-    "pj": 5,
-    "g": 3,
+    "pts": 12,
+    "pj": 6,
+    "g": 4,
     "e": 0,
     "p": 2,
-    "gf": 21,
-    "gc": 17,
+    "gf": 25,
+    "gc": 18,
     "propio": false
    },
    {
     "equipo": "PORTO DO SON C.F.",
-    "pts": 9,
-    "pj": 5,
-    "g": 3,
+    "pts": 12,
+    "pj": 6,
+    "g": 4,
     "e": 0,
     "p": 2,
-    "gf": 19,
-    "gc": 17,
+    "gf": 23,
+    "gc": 19,
     "propio": false
    },
    {
@@ -9194,46 +9194,46 @@ const EQUIPOS = [
    },
    {
     "equipo": "S.D. ESCLAVITUD",
-    "pts": 5,
-    "pj": 5,
+    "pts": 6,
+    "pj": 6,
     "g": 1,
-    "e": 2,
+    "e": 3,
     "p": 2,
-    "gf": 9,
-    "gc": 12,
+    "gf": 10,
+    "gc": 13,
     "propio": false
    },
    {
     "equipo": "C.C.D. TARAGOÑA",
     "pts": 5,
-    "pj": 5,
+    "pj": 6,
     "g": 1,
     "e": 2,
-    "p": 2,
-    "gf": 14,
-    "gc": 19,
+    "p": 3,
+    "gf": 15,
+    "gc": 23,
     "propio": false
    },
    {
     "equipo": "ATLETICO OLEIROS",
-    "pts": 4,
-    "pj": 5,
+    "pts": 5,
+    "pj": 6,
     "g": 1,
-    "e": 1,
+    "e": 2,
     "p": 3,
-    "gf": 13,
-    "gc": 30,
+    "gf": 14,
+    "gc": 31,
     "propio": false
    },
    {
     "equipo": "C.F. NOIA \"B\"",
     "pts": 3,
-    "pj": 5,
+    "pj": 6,
     "g": 0,
     "e": 3,
-    "p": 2,
-    "gf": 9,
-    "gc": 21,
+    "p": 3,
+    "gf": 11,
+    "gc": 25,
     "propio": false
    },
    {
@@ -9464,7 +9464,7 @@ const EQUIPOS = [
    "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
    "CORDEIRO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000890384_escudo_Cordeiro_CF.png"
   },
-  "descargado": "2026-11-26T23:54"
+  "descargado": "2026-11-28T18:59"
  },
  {
   "id": "benjamin-c",
