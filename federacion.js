@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-11-29T17:53";
+const ACTUALIZADO = "2026-11-30T00:16";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2884,7 +2884,7 @@ const EQUIPOS = [
    "VICTORIA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000004135_victoriacfblanco.jpg",
    "ORZAN S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000881577_escudo_orzan.png"
   },
-  "descargado": "2026-11-28T10:28"
+  "descargado": "2026-11-30T00:15"
  },
  {
   "id": "femenino-b",
@@ -2924,6 +2924,17 @@ const EQUIPOS = [
   "delegados": [],
   "clasificacion": [
    {
+    "equipo": "RACING SAN LORENZO",
+    "pts": 19,
+    "pj": 7,
+    "g": 6,
+    "e": 1,
+    "p": 0,
+    "gf": 29,
+    "gc": 7,
+    "propio": false
+   },
+   {
     "equipo": "S.D. XUVENTÚ AGUIÑO",
     "pts": 17,
     "pj": 7,
@@ -2932,17 +2943,6 @@ const EQUIPOS = [
     "p": 0,
     "gf": 29,
     "gc": 4,
-    "propio": false
-   },
-   {
-    "equipo": "RACING SAN LORENZO",
-    "pts": 16,
-    "pj": 6,
-    "g": 5,
-    "e": 1,
-    "p": 0,
-    "gf": 21,
-    "gc": 7,
     "propio": false
    },
    {
@@ -3036,12 +3036,12 @@ const EQUIPOS = [
    {
     "equipo": "ANTAS S.D. \"B\"",
     "pts": 6,
-    "pj": 6,
+    "pj": 7,
     "g": 2,
     "e": 0,
-    "p": 4,
+    "p": 5,
     "gf": 8,
-    "gc": 18,
+    "gc": 26,
     "propio": false
    },
    {
@@ -3332,7 +3332,7 @@ const EQUIPOS = [
    "CARBALLEDO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001099155_IMG_4110.jpeg",
    "VICTORIA F.C. \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000600738_Victoria_FC.jpg"
   },
-  "descargado": "2026-11-28T18:57"
+  "descargado": "2026-11-30T00:15"
  },
  {
   "id": "juvenil-b",
@@ -3383,6 +3383,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "SOCIEDADE DEPORTIVA O PINO",
+    "pts": 27,
+    "pj": 11,
+    "g": 9,
+    "e": 0,
+    "p": 2,
+    "gf": 29,
+    "gc": 16,
+    "propio": false
+   },
+   {
     "equipo": "E.F. LALIN",
     "pts": 25,
     "pj": 11,
@@ -3391,17 +3402,6 @@ const EQUIPOS = [
     "p": 2,
     "gf": 33,
     "gc": 13,
-    "propio": false
-   },
-   {
-    "equipo": "SOCIEDADE DEPORTIVA O PINO",
-    "pts": 24,
-    "pj": 10,
-    "g": 8,
-    "e": 0,
-    "p": 2,
-    "gf": 26,
-    "gc": 14,
     "propio": false
    },
    {
@@ -3416,25 +3416,36 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "A.D. NICRARIENSE",
-    "pts": 19,
-    "pj": 10,
-    "g": 6,
-    "e": 1,
-    "p": 3,
-    "gf": 25,
-    "gc": 13,
+    "equipo": "C.F. NOIA",
+    "pts": 21,
+    "pj": 11,
+    "g": 7,
+    "e": 0,
+    "p": 4,
+    "gf": 30,
+    "gc": 21,
     "propio": false
    },
    {
-    "equipo": "C.F. NOIA",
-    "pts": 18,
-    "pj": 10,
+    "equipo": "A.D. NICRARIENSE",
+    "pts": 20,
+    "pj": 11,
     "g": 6,
-    "e": 0,
-    "p": 4,
+    "e": 2,
+    "p": 3,
     "gf": 28,
-    "gc": 21,
+    "gc": 16,
+    "propio": false
+   },
+   {
+    "equipo": "VICTORIA F.C.",
+    "pts": 19,
+    "pj": 11,
+    "g": 6,
+    "e": 1,
+    "p": 4,
+    "gf": 22,
+    "gc": 22,
     "propio": false
    },
    {
@@ -3449,47 +3460,36 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "VICTORIA F.C.",
-    "pts": 16,
-    "pj": 10,
-    "g": 5,
-    "e": 1,
-    "p": 4,
-    "gf": 19,
-    "gc": 21,
-    "propio": false
-   },
-   {
     "equipo": "E.F.M CONCELLO DE BOIRO",
-    "pts": 16,
-    "pj": 10,
+    "pts": 17,
+    "pj": 11,
     "g": 5,
-    "e": 1,
+    "e": 2,
     "p": 4,
-    "gf": 27,
-    "gc": 23,
+    "gf": 30,
+    "gc": 26,
     "propio": true
    },
    {
     "equipo": "ATLETICO FATIMA",
     "pts": 12,
-    "pj": 10,
+    "pj": 11,
     "g": 4,
     "e": 0,
-    "p": 6,
+    "p": 7,
     "gf": 30,
-    "gc": 23,
+    "gc": 25,
     "propio": false
    },
    {
     "equipo": "C.F. CIRE DE MELIDE",
     "pts": 12,
-    "pj": 10,
+    "pj": 11,
     "g": 4,
     "e": 0,
-    "p": 6,
-    "gf": 20,
-    "gc": 20,
+    "p": 7,
+    "gf": 22,
+    "gc": 23,
     "propio": false
    },
    {
@@ -3539,12 +3539,12 @@ const EQUIPOS = [
    {
     "equipo": "C.D. COMPAÑÍA DE MARÍA",
     "pts": 0,
-    "pj": 10,
+    "pj": 11,
     "g": 0,
     "e": 0,
-    "p": 10,
-    "gf": 4,
-    "gc": 28,
+    "p": 11,
+    "gf": 5,
+    "gc": 31,
     "propio": false
    }
   ],
@@ -3645,8 +3645,8 @@ const EQUIPOS = [
     "hora": "19:00",
     "local": false,
     "rival": "A.D. NICRARIENSE",
-    "resultado": "",
-    "campo": "Cepelo-Negreira"
+    "resultado": "3-3",
+    "campo": ""
    },
    {
     "jornada": 12,
@@ -3655,7 +3655,7 @@ const EQUIPOS = [
     "local": true,
     "rival": "S.D. XUVENTÚ AGUIÑO",
     "resultado": "",
-    "campo": ""
+    "campo": "Valiño - Cabo De Cruz"
    },
    {
     "jornada": 13,
@@ -3823,24 +3823,24 @@ const EQUIPOS = [
   "competicion": "Juvenil - Primeira Futgal · Santiago",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26992195&codcompeticion=26992193",
   "escudos": {
-   "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
-   "C.D. CONXO SANTIAGO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg",
-   "ESCOLA ESTRADA FUTBOL BASE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000639247_ESCU_ESCO.jpg",
    "BERTAMIRANS F.C. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001606570_escudo_bertamirans__1_.png",
    "C.D. ROIS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001016821_Escudo_25ANIV.jpg",
-   "E.F. LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg",
-   "C.D. SAR - EXTRAMUNDI": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001222302_Screenshot_20230519_110613_Gallery.jpg",
-   "C.D. UNION": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932451_escudo_color.png",
-   "C.F. NOIA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001349346_escudo_noia1.png",
+   "VICTORIA F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000600738_Victoria_FC.jpg",
+   "ESCOLA ESTRADA FUTBOL BASE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000639247_ESCU_ESCO.jpg",
    "ATLETICO FATIMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png",
+   "C.D. COMPAÑÍA DE MARÍA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001661407_ESCUDO.jpg",
+   "C.D. CONXO SANTIAGO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg",
+   "C.F. NOIA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001349346_escudo_noia1.png",
+   "E.F.M CONCELLO DE BOIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg",
+   "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
+   "C.D. UNION": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932451_escudo_color.png",
+   "A.D. NICRARIENSE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000668205_logo_JPEG.jpg",
+   "E.F. LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg",
    "SOCIEDADE DEPORTIVA O PINO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000004743_o_pino.png",
    "C.F. CIRE DE MELIDE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001634_Escudo_Cire.jpg",
-   "A.D. NICRARIENSE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000668205_logo_JPEG.jpg",
-   "E.F.M CONCELLO DE BOIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg",
-   "C.D. COMPAÑÍA DE MARÍA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001661407_ESCUDO.jpg",
-   "VICTORIA F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000600738_Victoria_FC.jpg"
+   "C.D. SAR - EXTRAMUNDI": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001222302_Screenshot_20230519_110613_Gallery.jpg"
   },
-  "descargado": "2026-11-28T18:58"
+  "descargado": "2026-11-30T00:16"
  },
  {
   "id": "juvenil-c",
@@ -3879,6 +3879,17 @@ const EQUIPOS = [
   ],
   "clasificacion": [
    {
+    "equipo": "ACADEMIA NOVA XERACION V.A.",
+    "pts": 30,
+    "pj": 11,
+    "g": 10,
+    "e": 0,
+    "p": 1,
+    "gf": 54,
+    "gc": 13,
+    "propio": false
+   },
+   {
     "equipo": "S.D. ESCLAVITUD",
     "pts": 27,
     "pj": 10,
@@ -3898,17 +3909,6 @@ const EQUIPOS = [
     "p": 1,
     "gf": 53,
     "gc": 12,
-    "propio": false
-   },
-   {
-    "equipo": "ACADEMIA NOVA XERACION V.A.",
-    "pts": 27,
-    "pj": 10,
-    "g": 9,
-    "e": 0,
-    "p": 1,
-    "gf": 50,
-    "gc": 13,
     "propio": false
    },
    {
@@ -3945,14 +3945,25 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "AMIO S.D. \"C\"",
+    "pts": 16,
+    "pj": 11,
+    "g": 4,
+    "e": 4,
+    "p": 3,
+    "gf": 41,
+    "gc": 28,
+    "propio": false
+   },
+   {
     "equipo": "C.F. NOIA \"B\"",
     "pts": 15,
-    "pj": 9,
+    "pj": 10,
     "g": 5,
     "e": 0,
-    "p": 4,
+    "p": 5,
     "gf": 35,
-    "gc": 15,
+    "gc": 19,
     "propio": false
    },
    {
@@ -3964,17 +3975,6 @@ const EQUIPOS = [
     "p": 5,
     "gf": 28,
     "gc": 29,
-    "propio": false
-   },
-   {
-    "equipo": "AMIO S.D. \"C\"",
-    "pts": 13,
-    "pj": 10,
-    "g": 3,
-    "e": 4,
-    "p": 3,
-    "gf": 30,
-    "gc": 27,
     "propio": false
    },
    {
@@ -4024,12 +4024,12 @@ const EQUIPOS = [
    {
     "equipo": "CARREIRA C.F.",
     "pts": 2,
-    "pj": 10,
+    "pj": 11,
     "g": 0,
     "e": 2,
-    "p": 8,
-    "gf": 9,
-    "gc": 68,
+    "p": 9,
+    "gf": 10,
+    "gc": 79,
     "propio": false
    },
    {
@@ -4335,7 +4335,7 @@ const EQUIPOS = [
    "AMIO S.D. \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG",
    "C.D. DODRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000888594_escudo_dodro.jpg"
   },
-  "descargado": "2026-11-28T18:58"
+  "descargado": "2026-11-30T00:16"
  },
  {
   "id": "cadete-a",
@@ -8776,24 +8776,24 @@ const EQUIPOS = [
    },
    {
     "equipo": "S.D. CACHEIRAS",
-    "pts": 15,
-    "pj": 6,
-    "g": 5,
+    "pts": 18,
+    "pj": 7,
+    "g": 6,
     "e": 0,
     "p": 1,
-    "gf": 26,
-    "gc": 8,
+    "gf": 30,
+    "gc": 9,
     "propio": false
    },
    {
     "equipo": "S.D. COMPOSTELA",
-    "pts": 13,
-    "pj": 6,
-    "g": 4,
+    "pts": 16,
+    "pj": 7,
+    "g": 5,
     "e": 1,
     "p": 1,
-    "gf": 27,
-    "gc": 6,
+    "gf": 33,
+    "gc": 7,
     "propio": false
    },
    {
@@ -8843,12 +8843,12 @@ const EQUIPOS = [
    {
     "equipo": "C.F. NOIA",
     "pts": 7,
-    "pj": 7,
+    "pj": 8,
     "g": 2,
     "e": 1,
-    "p": 4,
-    "gf": 16,
-    "gc": 28,
+    "p": 5,
+    "gf": 17,
+    "gc": 34,
     "propio": false
    },
    {
@@ -8865,12 +8865,12 @@ const EQUIPOS = [
    {
     "equipo": "CIDADE DE RIBEIRA C.F.",
     "pts": 4,
-    "pj": 7,
+    "pj": 8,
     "g": 1,
     "e": 1,
-    "p": 5,
-    "gf": 15,
-    "gc": 27,
+    "p": 6,
+    "gf": 16,
+    "gc": 31,
     "propio": false
    },
    {
@@ -9172,7 +9172,7 @@ const EQUIPOS = [
    "ATLETICO FATIMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png",
    "S.D. COMPOSTELA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001010839_logo___copia.jpg"
   },
-  "descargado": "2026-11-28T18:58"
+  "descargado": "2026-11-30T00:16"
  },
  {
   "id": "benjamin-b",
