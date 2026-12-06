@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-06T17:10";
+const ACTUALIZADO = "2026-12-06T23:23";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2567,13 +2567,13 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "P.M. FRIOL",
-    "pts": 32,
-    "pj": 12,
-    "g": 10,
+    "pts": 35,
+    "pj": 13,
+    "g": 11,
     "e": 2,
     "p": 0,
-    "gf": 21,
-    "gc": 8,
+    "gf": 23,
+    "gc": 9,
     "propio": false
    },
    {
@@ -2611,69 +2611,58 @@ const EQUIPOS = [
    },
    {
     "equipo": "VICTORIA F.C.",
-    "pts": 23,
-    "pj": 12,
-    "g": 7,
+    "pts": 26,
+    "pj": 13,
+    "g": 8,
     "e": 2,
     "p": 3,
-    "gf": 27,
+    "gf": 32,
     "gc": 12,
     "propio": false
    },
    {
     "equipo": "ORZAN S.D.",
     "pts": 23,
-    "pj": 12,
+    "pj": 13,
     "g": 7,
     "e": 2,
-    "p": 3,
-    "gf": 15,
-    "gc": 13,
+    "p": 4,
+    "gf": 16,
+    "gc": 15,
     "propio": false
    },
    {
     "equipo": "VICTORIA C.F. \"B\"",
     "pts": 21,
-    "pj": 12,
+    "pj": 13,
     "g": 6,
     "e": 3,
-    "p": 3,
+    "p": 4,
     "gf": 23,
-    "gc": 16,
+    "gc": 21,
     "propio": false
    },
    {
     "equipo": "E.F.F. ROSALIA",
     "pts": 17,
-    "pj": 12,
+    "pj": 13,
     "g": 5,
     "e": 2,
-    "p": 5,
-    "gf": 11,
-    "gc": 18,
+    "p": 6,
+    "gf": 12,
+    "gc": 20,
     "propio": false
    },
    {
     "equipo": "E.F.M CONCELLO DE BOIRO",
-    "pts": 13,
-    "pj": 12,
-    "g": 4,
+    "pts": 16,
+    "pj": 13,
+    "g": 5,
     "e": 1,
     "p": 7,
-    "gf": 14,
-    "gc": 26,
+    "gf": 17,
+    "gc": 27,
     "propio": true
-   },
-   {
-    "equipo": "S.D. O VAL",
-    "pts": 13,
-    "pj": 12,
-    "g": 4,
-    "e": 1,
-    "p": 7,
-    "gf": 14,
-    "gc": 30,
-    "propio": false
    },
    {
     "equipo": "BERGANTIÑOS C.F.",
@@ -2687,6 +2676,28 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "S.D. O VAL",
+    "pts": 13,
+    "pj": 13,
+    "g": 4,
+    "e": 1,
+    "p": 8,
+    "gf": 15,
+    "gc": 33,
+    "propio": false
+   },
+   {
+    "equipo": "TOMIÑO F.C.",
+    "pts": 12,
+    "pj": 14,
+    "g": 4,
+    "e": 0,
+    "p": 10,
+    "gf": 12,
+    "gc": 43,
+    "propio": false
+   },
+   {
     "equipo": "ATLETICO SAN PEDRO",
     "pts": 11,
     "pj": 13,
@@ -2695,17 +2706,6 @@ const EQUIPOS = [
     "p": 8,
     "gf": 12,
     "gc": 39,
-    "propio": false
-   },
-   {
-    "equipo": "TOMIÑO F.C.",
-    "pts": 9,
-    "pj": 13,
-    "g": 3,
-    "e": 0,
-    "p": 10,
-    "gf": 10,
-    "gc": 42,
     "propio": false
    },
    {
@@ -2826,7 +2826,7 @@ const EQUIPOS = [
     "hora": "16:00",
     "local": false,
     "rival": "S.D. O VAL",
-    "resultado": "",
+    "resultado": "1-3",
     "campo": ""
    },
    {
@@ -2974,7 +2974,7 @@ const EQUIPOS = [
    "VICTORIA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000004135_victoriacfblanco.jpg",
    "ORZAN S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000881577_escudo_orzan.png"
   },
-  "descargado": "2026-12-05T18:00"
+  "descargado": "2026-12-06T23:23"
  },
  {
   "id": "femenino-b",
@@ -3027,21 +3027,32 @@ const EQUIPOS = [
    },
    {
     "equipo": "S.D. XUVENTÚ AGUIÑO",
-    "pts": 17,
-    "pj": 7,
-    "g": 5,
+    "pts": 20,
+    "pj": 8,
+    "g": 6,
     "e": 2,
     "p": 0,
-    "gf": 29,
-    "gc": 4,
+    "gf": 39,
+    "gc": 6,
+    "propio": false
+   },
+   {
+    "equipo": "MILLADOIRO S.D.",
+    "pts": 17,
+    "pj": 8,
+    "g": 5,
+    "e": 2,
+    "p": 1,
+    "gf": 23,
+    "gc": 9,
     "propio": false
    },
    {
     "equipo": "ARZUA FUTBOL CLUB FEMENINO",
-    "pts": 15,
-    "pj": 7,
+    "pts": 16,
+    "pj": 8,
     "g": 5,
-    "e": 0,
+    "e": 1,
     "p": 2,
     "gf": 26,
     "gc": 13,
@@ -3049,90 +3060,79 @@ const EQUIPOS = [
    },
    {
     "equipo": "E.F.M CONCELLO DE BOIRO \"B\"",
-    "pts": 15,
-    "pj": 7,
+    "pts": 16,
+    "pj": 8,
     "g": 5,
-    "e": 0,
+    "e": 1,
     "p": 2,
-    "gf": 14,
-    "gc": 10,
+    "gf": 16,
+    "gc": 12,
     "propio": true
    },
    {
-    "equipo": "MILLADOIRO S.D.",
+    "equipo": "ESCOLA DE FUTBOL LALIN",
     "pts": 14,
-    "pj": 7,
+    "pj": 8,
     "g": 4,
     "e": 2,
-    "p": 1,
-    "gf": 19,
-    "gc": 8,
-    "propio": false
-   },
-   {
-    "equipo": "ESCOLA DE FUTBOL LALIN",
-    "pts": 13,
-    "pj": 7,
-    "g": 4,
-    "e": 1,
     "p": 2,
-    "gf": 13,
-    "gc": 14,
+    "gf": 15,
+    "gc": 16,
     "propio": false
    },
    {
     "equipo": "A.D.C. MONTE FORTE",
-    "pts": 9,
-    "pj": 7,
-    "g": 3,
+    "pts": 12,
+    "pj": 8,
+    "g": 4,
     "e": 0,
     "p": 4,
-    "gf": 24,
-    "gc": 22,
+    "gf": 28,
+    "gc": 23,
     "propio": false
    },
    {
     "equipo": "S.G. COMERCIAL",
     "pts": 9,
-    "pj": 7,
+    "pj": 8,
     "g": 3,
     "e": 0,
-    "p": 4,
-    "gf": 11,
-    "gc": 16,
-    "propio": false
-   },
-   {
-    "equipo": "C.D. ROIS",
-    "pts": 6,
-    "pj": 6,
-    "g": 2,
-    "e": 0,
-    "p": 4,
-    "gf": 11,
-    "gc": 15,
+    "p": 5,
+    "gf": 12,
+    "gc": 20,
     "propio": false
    },
    {
     "equipo": "C.D. DODRO",
-    "pts": 6,
-    "pj": 7,
+    "pts": 7,
+    "pj": 8,
     "g": 2,
-    "e": 0,
+    "e": 1,
     "p": 5,
     "gf": 5,
     "gc": 12,
     "propio": false
    },
    {
-    "equipo": "ANTAS S.D. \"B\"",
+    "equipo": "C.D. ROIS",
     "pts": 6,
     "pj": 7,
     "g": 2,
     "e": 0,
     "p": 5,
-    "gf": 8,
-    "gc": 26,
+    "gf": 12,
+    "gc": 19,
+    "propio": false
+   },
+   {
+    "equipo": "ANTAS S.D. \"B\"",
+    "pts": 6,
+    "pj": 8,
+    "g": 2,
+    "e": 0,
+    "p": 6,
+    "gf": 10,
+    "gc": 36,
     "propio": false
    },
    {
@@ -3239,8 +3239,8 @@ const EQUIPOS = [
     "hora": "18:00",
     "local": true,
     "rival": "ESCOLA DE FUTBOL LALIN",
-    "resultado": "",
-    "campo": "Vista Alegre - Boiro"
+    "resultado": "2-2",
+    "campo": ""
    },
    {
     "jornada": 9,
@@ -3249,7 +3249,7 @@ const EQUIPOS = [
     "local": false,
     "rival": "S.G. COMERCIAL",
     "resultado": "",
-    "campo": ""
+    "campo": "Municipal Rodríguez Lago 1"
    },
    {
     "jornada": 10,
@@ -3408,22 +3408,22 @@ const EQUIPOS = [
   "competicion": "Femenina - Tercera Division Galega · L.G.F. 3ª Division Femenina | Grupo 3",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=28875131&codcompeticion=26991168",
   "escudos": {
-   "RESMON C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001115552_Screenshot_20231002_110210_Drive.jpg",
-   "RACING SAN LORENZO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000003293_Racing_San_Lorenzo.JPG",
-   "E.F.M CONCELLO DE BOIRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg",
-   "ESCOLA DE FUTBOL LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg",
+   "C.D. DODRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000888594_escudo_dodro.jpg",
    "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
    "ANTAS S.D. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011585762_SD_ANTAS.png",
-   "C.D. DODRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000888594_escudo_dodro.jpg",
-   "ARZUA FUTBOL CLUB FEMENINO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000731166_ESCUDO.JPG",
-   "MILLADOIRO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000914349_escudo_milladoiro.jpg",
-   "S.G. COMERCIAL": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000958919_COMERCIAL_ESCUDO.jpg",
+   "RESMON C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001115552_Screenshot_20231002_110210_Drive.jpg",
+   "RACING SAN LORENZO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000003293_Racing_San_Lorenzo.JPG",
    "A.D.C. MONTE FORTE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000943730_IMG_20210928_WA0047.jpg",
    "C.D. ROIS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001016821_Escudo_25ANIV.jpg",
+   "MILLADOIRO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000914349_escudo_milladoiro.jpg",
+   "S.G. COMERCIAL": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000958919_COMERCIAL_ESCUDO.jpg",
+   "E.F.M CONCELLO DE BOIRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg",
+   "ESCOLA DE FUTBOL LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg",
    "CARBALLEDO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001099155_IMG_4110.jpeg",
+   "ARZUA FUTBOL CLUB FEMENINO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000731166_ESCUDO.JPG",
    "VICTORIA F.C. \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000600738_Victoria_FC.jpg"
   },
-  "descargado": "2026-12-05T18:00"
+  "descargado": "2026-12-06T23:23"
  },
  {
   "id": "juvenil-b",
@@ -3931,7 +3931,7 @@ const EQUIPOS = [
    "C.F. CIRE DE MELIDE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001634_Escudo_Cire.jpg",
    "C.D. SAR - EXTRAMUNDI": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001222302_Screenshot_20230519_110613_Gallery.jpg"
   },
-  "descargado": "2026-12-05T18:00"
+  "descargado": "2026-12-06T23:23"
  },
  {
   "id": "juvenil-c",
@@ -8143,7 +8143,7 @@ const EQUIPOS = [
    "E.D. XUVENTUDE OROSO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0012023275_ESCUDOS_EDXO_2.png",
    "E.F. LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg"
   },
-  "descargado": "2026-12-05T00:59"
+  "descargado": "2026-12-06T23:22"
  },
  {
   "id": "alevin-b",
@@ -8584,7 +8584,7 @@ const EQUIPOS = [
    "C.D. UNION": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932451_escudo_color.png",
    "CARREIRA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000806424_IMG_20190717_160949.jpg"
   },
-  "descargado": "2026-12-05T17:59"
+  "descargado": "2026-12-06T23:22"
  },
  {
   "id": "alevin-c",
