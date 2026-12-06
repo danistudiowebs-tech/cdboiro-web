@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-06T00:05";
+const ACTUALIZADO = "2026-12-06T07:33";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -6304,7 +6304,7 @@ const EQUIPOS = [
    "A.C.D. A SECA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000786422_New_Escudo_poco_peso.jpg",
    "AROSA S.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011661351_ESCUDO_AROSA_SC.png"
   },
-  "descargado": "2026-12-04T17:58"
+  "descargado": "2026-12-06T07:32"
  },
  {
   "id": "infantil-b",
@@ -6804,7 +6804,7 @@ const EQUIPOS = [
    "E.D.S. SANTA MARTA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932995_Escudo_JPEG.jpg",
    "S.D. VILLESTRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001041063_CEE6374B_41AB_4193_9B06_BF6B0D94B4B1.jpeg"
   },
-  "descargado": "2026-12-04T17:59"
+  "descargado": "2026-12-06T07:33"
  },
  {
   "id": "infantil-c",
@@ -9556,7 +9556,7 @@ const EQUIPOS = [
    "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
    "CORDEIRO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000890384_escudo_Cordeiro_CF.png"
   },
-  "descargado": "2026-12-04T08:38"
+  "descargado": "2026-12-06T07:32"
  },
  {
   "id": "benjamin-c",
@@ -9796,7 +9796,7 @@ const EQUIPOS = [
    "CIDADE DE RIBEIRA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932504_Escudo_Cidade_de_Ribeira_bis.jpg",
    "C.C.D. TARAGOÑA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001211323_CCD_Logo.jpg"
   },
-  "descargado": "2026-12-04T17:58"
+  "descargado": "2026-12-06T07:32"
  },
  {
   "id": "prebenjamin-a",
@@ -10042,7 +10042,7 @@ const EQUIPOS = [
    "C.D. CONXO SANTIAGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg",
    "S.R. CALO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001666392_escudo_cl__sico.png"
   },
-  "descargado": "2026-12-04T17:58"
+  "descargado": "2026-12-06T07:33"
  },
  {
   "id": "prebenjamin-b",
