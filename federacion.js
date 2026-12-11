@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-11T03:28";
+const ACTUALIZADO = "2026-12-11T20:54";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -3423,7 +3423,7 @@ const EQUIPOS = [
    "ARZUA FUTBOL CLUB FEMENINO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000731166_ESCUDO.JPG",
    "VICTORIA F.C. \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000600738_Victoria_FC.jpg"
   },
-  "descargado": "2026-12-08T20:28"
+  "descargado": "2026-12-11T20:53"
  },
  {
   "id": "juvenil-b",
@@ -3563,12 +3563,12 @@ const EQUIPOS = [
    },
    {
     "equipo": "ATLETICO FATIMA",
-    "pts": 12,
-    "pj": 11,
-    "g": 4,
+    "pts": 15,
+    "pj": 12,
+    "g": 5,
     "e": 0,
     "p": 7,
-    "gf": 30,
+    "gf": 32,
     "gc": 25,
     "propio": false
    },
@@ -3630,12 +3630,12 @@ const EQUIPOS = [
    {
     "equipo": "C.D. COMPAÑÍA DE MARÍA",
     "pts": 0,
-    "pj": 11,
+    "pj": 12,
     "g": 0,
     "e": 0,
-    "p": 11,
+    "p": 12,
     "gf": 5,
-    "gc": 31,
+    "gc": 33,
     "propio": false
    }
   ],
@@ -3931,7 +3931,7 @@ const EQUIPOS = [
    "BERTAMIRANS F.C. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001606570_escudo_bertamirans__1_.png",
    "C.D. ROIS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001016821_Escudo_25ANIV.jpg"
   },
-  "descargado": "2026-12-09T05:45"
+  "descargado": "2026-12-11T20:53"
  },
  {
   "id": "juvenil-c",
@@ -4426,7 +4426,7 @@ const EQUIPOS = [
    "AMIO S.D. \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG",
    "C.D. DODRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000888594_escudo_dodro.jpg"
   },
-  "descargado": "2026-12-09T05:45"
+  "descargado": "2026-12-11T20:53"
  },
  {
   "id": "cadete-a",
@@ -4930,7 +4930,7 @@ const EQUIPOS = [
    "BERTAMIRANS F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001606570_escudo_bertamirans__1_.png",
    "ESCOLA ESTRADA FUTBOL BASE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000639247_ESCU_ESCO.jpg"
   },
-  "descargado": "2026-12-09T05:45"
+  "descargado": "2026-12-11T20:54"
  },
  {
   "id": "cadete-b",
@@ -8795,7 +8795,7 @@ const EQUIPOS = [
    },
    {
     "jornada": 8,
-    "fecha": "2026-12-13",
+    "fecha": "2026-12-12",
     "hora": "11:00",
     "local": false,
     "rival": "CROCHA BALOMPE C.F.",
@@ -8817,16 +8817,16 @@ const EQUIPOS = [
   "escudos": {
    "S.D. XUVENTÚ AGUIÑO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
    "CIDADE DE RIBEIRA C.F. \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932504_Escudo_Cidade_de_Ribeira_bis.jpg",
+   "CROCHA BALOMPE C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028681_ESCUDO_CROCHA.jpg",
+   "E.F.M CONCELLO DE BOIRO \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg",
    "ATLETICO OLEIROS \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001119543_ESC_ATL_TICO_OLEIROS.png",
    "CARREIRA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000806424_IMG_20190717_160949.jpg",
    "C.D. UNION \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932451_escudo_color.png",
    "C.C.D. TARAGOÑA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001211323_CCD_Logo.jpg",
    "S.D. ABANQUEIRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001004288_Screenshot_20220621_222918.jpg",
-   "PUEBLA F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000808184_FB_IMG_1437832053515.jpg",
-   "CROCHA BALOMPE C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028681_ESCUDO_CROCHA.jpg",
-   "E.F.M CONCELLO DE BOIRO \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg"
+   "PUEBLA F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000808184_FB_IMG_1437832053515.jpg"
   },
-  "descargado": "2026-12-09T05:46"
+  "descargado": "2026-12-11T20:54"
  },
  {
   "id": "benjamin-a",
