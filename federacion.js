@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-11T20:54";
+const ACTUALIZADO = "2026-12-12T11:07";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -5438,7 +5438,7 @@ const EQUIPOS = [
    "C.D. CONXO SANTIAGO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg",
    "S.D. NEGREIRA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001574_negreira.jpg"
   },
-  "descargado": "2026-12-09T20:57"
+  "descargado": "2026-12-12T11:06"
  },
  {
   "id": "cadete-c",
@@ -5890,7 +5890,7 @@ const EQUIPOS = [
    "AMIO S.D. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG",
    "ATLETICO FATIMA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png"
   },
-  "descargado": "2026-12-09T20:58"
+  "descargado": "2026-12-12T11:07"
  },
  {
   "id": "infantil-a",
@@ -5926,24 +5926,24 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "A.C.D. A SECA",
-    "pts": 36,
-    "pj": 12,
-    "g": 12,
+    "pts": 39,
+    "pj": 13,
+    "g": 13,
     "e": 0,
     "p": 0,
-    "gf": 65,
-    "gc": 6,
+    "gf": 68,
+    "gc": 8,
     "propio": false
    },
    {
     "equipo": "AROSA S.C.",
     "pts": 34,
-    "pj": 12,
+    "pj": 13,
     "g": 11,
     "e": 1,
-    "p": 0,
-    "gf": 72,
-    "gc": 3,
+    "p": 1,
+    "gf": 74,
+    "gc": 6,
     "propio": false
    },
    {
@@ -6393,7 +6393,7 @@ const EQUIPOS = [
    "E.F.M CONCELLO DE BOIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg",
    "JUV. CAMBADOS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001505452_cj_cambados_logo.png"
   },
-  "descargado": "2026-12-09T20:58"
+  "descargado": "2026-12-12T11:07"
  },
  {
   "id": "infantil-b",
@@ -6469,6 +6469,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "S.D. VILLESTRO",
+    "pts": 22,
+    "pj": 12,
+    "g": 7,
+    "e": 1,
+    "p": 4,
+    "gf": 34,
+    "gc": 24,
+    "propio": false
+   },
+   {
     "equipo": "BERTAMIRANS F.C. \"B\"",
     "pts": 22,
     "pj": 11,
@@ -6491,25 +6502,14 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "S.D. VILLESTRO",
-    "pts": 19,
-    "pj": 11,
-    "g": 6,
-    "e": 1,
-    "p": 4,
-    "gf": 31,
-    "gc": 22,
-    "propio": false
-   },
-   {
     "equipo": "E.F. LALIN \"B\"",
-    "pts": 14,
-    "pj": 11,
-    "g": 4,
+    "pts": 17,
+    "pj": 12,
+    "g": 5,
     "e": 2,
     "p": 5,
-    "gf": 30,
-    "gc": 26,
+    "gf": 32,
+    "gc": 27,
     "propio": false
    },
    {
@@ -6548,12 +6548,12 @@ const EQUIPOS = [
    {
     "equipo": "VICTORIA F.C. \"B\"",
     "pts": 11,
-    "pj": 11,
+    "pj": 12,
     "g": 3,
     "e": 2,
-    "p": 6,
-    "gf": 17,
-    "gc": 38,
+    "p": 7,
+    "gf": 18,
+    "gc": 40,
     "propio": false
    },
    {
@@ -6570,20 +6570,20 @@ const EQUIPOS = [
    {
     "equipo": "E.D.S. SANTA MARTA",
     "pts": 7,
-    "pj": 11,
+    "pj": 12,
     "g": 2,
     "e": 1,
-    "p": 8,
-    "gf": 12,
-    "gc": 47,
+    "p": 9,
+    "gf": 14,
+    "gc": 50,
     "propio": false
    },
    {
     "equipo": "E.F.M CONCELLO DE BOIRO \"B\"",
-    "pts": 1,
-    "pj": 11,
+    "pts": 2,
+    "pj": 12,
     "g": 0,
-    "e": 1,
+    "e": 2,
     "p": 10,
     "gf": 9,
     "gc": 59,
@@ -6591,10 +6591,10 @@ const EQUIPOS = [
    },
    {
     "equipo": "CIDADE DE RIBEIRA C.F. \"B\"",
-    "pts": 0,
-    "pj": 11,
+    "pts": 1,
+    "pj": 12,
     "g": 0,
-    "e": 0,
+    "e": 1,
     "p": 11,
     "gf": 6,
     "gc": 91,
@@ -6893,7 +6893,7 @@ const EQUIPOS = [
    "S.D. COMPOSTELA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001010839_logo___copia.jpg",
    "ATLETICO FATIMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png"
   },
-  "descargado": "2026-12-09T20:58"
+  "descargado": "2026-12-12T11:07"
  },
  {
   "id": "infantil-c",
@@ -9263,7 +9263,7 @@ const EQUIPOS = [
    "ATLETICO FATIMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png",
    "S.D. COMPOSTELA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001010839_logo___copia.jpg"
   },
-  "descargado": "2026-12-09T05:46"
+  "descargado": "2026-12-12T11:06"
  },
  {
   "id": "benjamin-b",
