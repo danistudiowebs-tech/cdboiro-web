@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-15T05:08";
+const ACTUALIZADO = "2026-12-16T01:12";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -44,57 +44,57 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "C.D. BOIRO",
-    "pts": 30,
-    "pj": 14,
-    "g": 9,
+    "pts": 33,
+    "pj": 15,
+    "g": 10,
     "e": 3,
     "p": 2,
-    "gf": 27,
+    "gf": 30,
     "gc": 13,
     "propio": true
    },
    {
     "equipo": "PONTEVEDRA C.F. \"B\"",
-    "pts": 23,
-    "pj": 14,
-    "g": 7,
+    "pts": 26,
+    "pj": 15,
+    "g": 8,
     "e": 2,
     "p": 5,
-    "gf": 25,
-    "gc": 16,
+    "gf": 27,
+    "gc": 17,
     "propio": false
    },
    {
     "equipo": "S.D. SARRIANA",
+    "pts": 24,
+    "pj": 15,
+    "g": 6,
+    "e": 6,
+    "p": 3,
+    "gf": 29,
+    "gc": 22,
+    "propio": false
+   },
+   {
+    "equipo": "SILVA S.D.",
     "pts": 23,
-    "pj": 14,
+    "pj": 15,
     "g": 6,
     "e": 5,
-    "p": 3,
-    "gf": 26,
+    "p": 4,
+    "gf": 20,
     "gc": 19,
     "propio": false
    },
    {
     "equipo": "C.D. BARCO",
     "pts": 23,
-    "pj": 14,
+    "pj": 15,
     "g": 6,
     "e": 5,
-    "p": 3,
-    "gf": 20,
-    "gc": 13,
-    "propio": false
-   },
-   {
-    "equipo": "SILVA S.D.",
-    "pts": 22,
-    "pj": 14,
-    "g": 6,
-    "e": 4,
     "p": 4,
     "gf": 20,
-    "gc": 19,
+    "gc": 14,
     "propio": false
    },
    {
@@ -120,6 +120,39 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "PORTONOVO S.D.",
+    "pts": 21,
+    "pj": 15,
+    "g": 6,
+    "e": 3,
+    "p": 6,
+    "gf": 21,
+    "gc": 24,
+    "propio": false
+   },
+   {
+    "equipo": "C.D. ARENTEIRO",
+    "pts": 20,
+    "pj": 15,
+    "g": 6,
+    "e": 2,
+    "p": 7,
+    "gf": 19,
+    "gc": 20,
+    "propio": false
+   },
+   {
+    "equipo": "ALONDRAS C.F.",
+    "pts": 19,
+    "pj": 15,
+    "g": 5,
+    "e": 4,
+    "p": 6,
+    "gf": 20,
+    "gc": 20,
+    "propio": false
+   },
+   {
     "equipo": "ATLETICO ARTEIXO",
     "pts": 19,
     "pj": 15,
@@ -131,90 +164,57 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "RACING CLUB VILLALBES",
-    "pts": 18,
-    "pj": 14,
-    "g": 4,
-    "e": 6,
-    "p": 4,
-    "gf": 17,
-    "gc": 16,
-    "propio": false
-   },
-   {
     "equipo": "CELTIGA F.C.",
-    "pts": 18,
-    "pj": 14,
+    "pts": 19,
+    "pj": 15,
     "g": 4,
-    "e": 6,
+    "e": 7,
     "p": 4,
-    "gf": 15,
-    "gc": 17,
-    "propio": false
-   },
-   {
-    "equipo": "GRAN PEÑA F.C.",
-    "pts": 18,
-    "pj": 14,
-    "g": 5,
-    "e": 3,
-    "p": 6,
-    "gf": 16,
-    "gc": 18,
-    "propio": false
-   },
-   {
-    "equipo": "PORTONOVO S.D.",
-    "pts": 18,
-    "pj": 14,
-    "g": 5,
-    "e": 3,
-    "p": 6,
-    "gf": 19,
-    "gc": 24,
+    "gf": 18,
+    "gc": 20,
     "propio": false
    },
    {
     "equipo": "U.D. SOMOZAS",
-    "pts": 17,
-    "pj": 14,
+    "pts": 18,
+    "pj": 15,
     "g": 4,
-    "e": 5,
+    "e": 6,
     "p": 5,
     "gf": 18,
     "gc": 18,
     "propio": false
    },
    {
-    "equipo": "C.D. ARENTEIRO",
-    "pts": 17,
-    "pj": 14,
+    "equipo": "RACING CLUB VILLALBES",
+    "pts": 18,
+    "pj": 15,
+    "g": 4,
+    "e": 6,
+    "p": 5,
+    "gf": 18,
+    "gc": 18,
+    "propio": false
+   },
+   {
+    "equipo": "GRAN PEÑA F.C.",
+    "pts": 18,
+    "pj": 15,
     "g": 5,
-    "e": 2,
+    "e": 3,
     "p": 7,
     "gf": 17,
-    "gc": 19,
+    "gc": 20,
     "propio": false
    },
    {
     "equipo": "ANTELA F.C.",
     "pts": 17,
-    "pj": 14,
+    "pj": 15,
     "g": 4,
     "e": 5,
-    "p": 5,
-    "gf": 14,
-    "gc": 17,
-    "propio": false
-   },
-   {
-    "equipo": "ALONDRAS C.F.",
-    "pts": 16,
-    "pj": 14,
-    "g": 4,
-    "e": 4,
     "p": 6,
-    "gf": 19,
+    "gf": 14,
     "gc": 20,
     "propio": false
    },
@@ -232,12 +232,12 @@ const EQUIPOS = [
    {
     "equipo": "VIVEIRO C.F.",
     "pts": 12,
-    "pj": 14,
+    "pj": 15,
     "g": 3,
     "e": 3,
-    "p": 8,
+    "p": 9,
     "gf": 9,
-    "gc": 18,
+    "gc": 20,
     "propio": false
    }
   ],
@@ -371,20 +371,20 @@ const EQUIPOS = [
    {
     "jornada": 15,
     "fecha": "2026-12-13",
-    "hora": "16:30",
+    "hora": "16:36",
     "local": false,
     "rival": "ANTELA F.C.",
-    "resultado": "",
-    "campo": "A Moreira (Xinzo de Limia)"
+    "resultado": "0-3",
+    "campo": ""
    },
    {
     "jornada": 16,
     "fecha": "2026-12-20",
-    "hora": "",
+    "hora": "16:45",
     "local": true,
     "rival": "S.D. SARRIANA",
     "resultado": "",
-    "campo": ""
+    "campo": "Campo De Fútbol De Barraña"
    },
    {
     "jornada": 17,
@@ -552,24 +552,24 @@ const EQUIPOS = [
   "competicion": "Tercera Federación · Grupo 1",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991073&codcompeticion=26991072",
   "escudos": {
-   "ATLETICO ARTEIXO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001414249_Escudo_Arteixo.png",
-   "ATL. CORUÑA MONTAÑEROS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000889647_AtleticoCorunaMonta.png",
-   "C.D. LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001176_ESCUDO_CD_LALIN.jpg",
-   "C.D. ESTRADENSE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000058_ESTRADENSE.png",
-   "C.D. ARENTEIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000913820_cda2.png",
-   "GRAN PEÑA F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001225589_EscFGF.jpg",
    "SILVA S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001103292_escudo_rfgf.jpg",
-   "U.D. SOMOZAS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000803857_ESCUDO_UD_SOMOZAS.jpg",
-   "ANTELA F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000990782_190D6AB5_6874_4016_B08B_0FD1552E489C.jpeg",
-   "C.D. BOIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001565_Boiro_CD.jpg",
-   "PONTEVEDRA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001003273_pontevedra_plano.jpg",
+   "ATL. CORUÑA MONTAÑEROS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000889647_AtleticoCorunaMonta.png",
    "RACING CLUB VILLALBES": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001826551_ESCUDO_SIN_FONDO.png",
-   "S.D. SARRIANA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001110750_E6082747_76A3_4983_8DE7_95EBE1B68ED7.jpeg",
+   "ANTELA F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000990782_190D6AB5_6874_4016_B08B_0FD1552E489C.jpeg",
    "CELTIGA F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000940110_ESCUDO_CELTIGA.jpg",
-   "PORTONOVO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000905955_escudo.png",
+   "ATLETICO ARTEIXO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001414249_Escudo_Arteixo.png",
+   "C.D. ESTRADENSE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000058_ESTRADENSE.png",
+   "PONTEVEDRA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001003273_pontevedra_plano.jpg",
+   "U.D. SOMOZAS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000803857_ESCUDO_UD_SOMOZAS.jpg",
+   "C.D. ARENTEIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000913820_cda2.png",
    "VIVEIRO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000022403_ESCUDO_VIVEIRO_C.F..png",
+   "C.D. LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001176_ESCUDO_CD_LALIN.jpg",
+   "GRAN PEÑA F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001225589_EscFGF.jpg",
    "C.D. BARCO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000970635_escudo_cd_barco_fondo_blanco.png",
-   "ALONDRAS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001008039_logoescalado_yotube.jpg"
+   "ALONDRAS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001008039_logoescalado_yotube.jpg",
+   "PORTONOVO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000905955_escudo.png",
+   "C.D. BOIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001565_Boiro_CD.jpg",
+   "S.D. SARRIANA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001110750_E6082747_76A3_4983_8DE7_95EBE1B68ED7.jpeg"
   },
   "actas": {
    "1": {
@@ -1851,31 +1851,123 @@ const EQUIPOS = [
     ],
     "rm": {},
     "id": "1428068"
+   },
+   "15": {
+    "t": [
+     "Borja Rey Ramos",
+     "Yoseban Montoto Estevez",
+     "Mateo Lago Pires",
+     "Iago Martínez Iglesias",
+     "Mario Romero Figueira",
+     "Enrique Lorenzo González",
+     "Juan Cambon Carro",
+     "Diego Enjamio Carrillo",
+     "David Fernández Corral",
+     "Gonzalo Landeira Rodríguez",
+     "Óscar González Granado"
+    ],
+    "s": [
+     "Alejandro Vila Santos",
+     "Enrique Vidal Blanco",
+     "Mario Prol Brea",
+     "Pablo Parada Freijido",
+     "Pablo Ozores Cortés",
+     "Izan Piñeiro Mosconi",
+     "Juan Manuel Blanco Bermúdez",
+     "Breogan Sio Asensio"
+    ],
+    "e": [
+     "Juan Manuel Blanco Bermúdez",
+     "Enrique Vidal Blanco",
+     "Pablo Parada Freijido",
+     "Pablo Ozores Cortés",
+     "Izan Piñeiro Mosconi"
+    ],
+    "g": {
+     "Gonzalo Landeira Rodríguez": 1,
+     "Juan Cambon Carro": 1,
+     "Yoseban Montoto Estevez": 1
+    },
+    "a": [
+     "Mario Romero Figueira"
+    ],
+    "r": [],
+    "d": {
+     "Borja Rey Ramos": 13,
+     "Yoseban Montoto Estevez": 2,
+     "Mateo Lago Pires": 3,
+     "Iago Martínez Iglesias": 5,
+     "Mario Romero Figueira": 6,
+     "Enrique Lorenzo González": 7,
+     "Juan Cambon Carro": 9,
+     "Diego Enjamio Carrillo": 14,
+     "David Fernández Corral": 16,
+     "Gonzalo Landeira Rodríguez": 17,
+     "Óscar González Granado": 19,
+     "Alejandro Vila Santos": 1,
+     "Enrique Vidal Blanco": 4,
+     "Mario Prol Brea": 10,
+     "Pablo Parada Freijido": 12,
+     "Pablo Ozores Cortés": 15,
+     "Izan Piñeiro Mosconi": 18,
+     "Juan Manuel Blanco Bermúdez": 21,
+     "Breogan Sio Asensio": 22
+    },
+    "c": [
+     [
+      "Juan Manuel Blanco Bermúdez",
+      "Óscar González Granado",
+      62
+     ],
+     [
+      "Enrique Vidal Blanco",
+      "Gonzalo Landeira Rodríguez",
+      71
+     ],
+     [
+      "Pablo Parada Freijido",
+      "Enrique Lorenzo González",
+      71
+     ],
+     [
+      "Pablo Ozores Cortés",
+      "Mario Romero Figueira",
+      85
+     ],
+     [
+      "Izan Piñeiro Mosconi",
+      "Juan Cambon Carro",
+      85
+     ]
+    ],
+    "rm": {},
+    "id": "1428076"
    }
   },
   "dorsales": {
-   "Borja Rey Ramos": 13,
-   "Yoseban Montoto Estevez": 2,
-   "Enrique Vidal Blanco": 4,
-   "Iago Martínez Iglesias": 5,
-   "Juan Cambon Carro": 9,
-   "Diego Enjamio Carrillo": 14,
-   "Gonzalo Landeira Rodríguez": 17,
-   "Yago Insua Comesaña": 18,
-   "Bruno Campos Castro": 20,
-   "Juan Manuel Blanco Bermúdez": 21,
-   "Aarón Martínez Ribeiro": 23,
    "Alejandro Vila Santos": 1,
-   "Mateo Lago Pires": 3,
+   "Yoseban Montoto Estevez": 2,
    "Enrique Lorenzo González": 7,
+   "Mateo Lago Pires": 3,
+   "Enrique Vidal Blanco": 4,
+   "Juan Cambon Carro": 9,
+   "Iago Martínez Iglesias": 5,
+   "Mario Prol Brea": 10,
+   "Mario Romero Figueira": 6,
    "Juan Pablo Barros Campos": 8,
+   "Borja Rey Ramos": 13,
    "Pablo Ozores Cortés": 15,
    "David Fernández Corral": 16,
+   "Gonzalo Landeira Rodríguez": 17,
+   "Juan Manuel Blanco Bermúdez": 21,
+   "Diego Enjamio Carrillo": 14,
    "Óscar González Granado": 19,
-   "Breogan Sio Asensio": 22,
+   "Aarón Martínez Ribeiro": 23,
    "Pablo Parada Freijido": 12,
-   "Mario Prol Brea": 10,
-   "Mario Romero Figueira": 6
+   "Breogan Sio Asensio": 22,
+   "Yago Insua Comesaña": 18,
+   "Bruno Campos Castro": 20,
+   "Izan Piñeiro Mosconi": 24
   },
   "perfiles": {
    "fecha": "2026-12-06T17:09",
@@ -1970,7 +2062,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-13T02:56"
+  "descargado": "2026-12-16T01:12"
  },
  {
   "id": "juvenil-a",
@@ -6426,46 +6518,68 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "ULLA PONTECESURES C.F.",
-    "pts": 31,
-    "pj": 11,
-    "g": 10,
+    "pts": 34,
+    "pj": 12,
+    "g": 11,
     "e": 1,
     "p": 0,
-    "gf": 52,
+    "gf": 55,
     "gc": 8,
     "propio": false
    },
    {
     "equipo": "S.D. COMPOSTELA \"B\"",
-    "pts": 28,
-    "pj": 11,
-    "g": 9,
+    "pts": 31,
+    "pj": 12,
+    "g": 10,
     "e": 1,
     "p": 1,
-    "gf": 46,
-    "gc": 17,
+    "gf": 54,
+    "gc": 18,
     "propio": false
    },
    {
     "equipo": "S.R. CALO",
-    "pts": 27,
-    "pj": 11,
-    "g": 8,
+    "pts": 30,
+    "pj": 12,
+    "g": 9,
     "e": 3,
     "p": 0,
-    "gf": 59,
-    "gc": 12,
+    "gf": 69,
+    "gc": 14,
     "propio": false
    },
    {
     "equipo": "A.D. NICRARIENSE",
     "pts": 27,
-    "pj": 11,
+    "pj": 12,
     "g": 9,
     "e": 0,
+    "p": 3,
+    "gf": 45,
+    "gc": 15,
+    "propio": false
+   },
+   {
+    "equipo": "BERTAMIRANS F.C. \"B\"",
+    "pts": 25,
+    "pj": 12,
+    "g": 8,
+    "e": 1,
+    "p": 3,
+    "gf": 40,
+    "gc": 9,
+    "propio": false
+   },
+   {
+    "equipo": "VEDRA-BOQUEIXÓN ESCOLA DEPORTIVA",
+    "pts": 22,
+    "pj": 12,
+    "g": 6,
+    "e": 4,
     "p": 2,
     "gf": 44,
-    "gc": 12,
+    "gc": 17,
     "propio": false
    },
    {
@@ -6477,28 +6591,6 @@ const EQUIPOS = [
     "p": 4,
     "gf": 34,
     "gc": 24,
-    "propio": false
-   },
-   {
-    "equipo": "BERTAMIRANS F.C. \"B\"",
-    "pts": 22,
-    "pj": 11,
-    "g": 7,
-    "e": 1,
-    "p": 3,
-    "gf": 37,
-    "gc": 8,
-    "propio": false
-   },
-   {
-    "equipo": "VEDRA-BOQUEIXÓN ESCOLA DEPORTIVA",
-    "pts": 19,
-    "pj": 11,
-    "g": 5,
-    "e": 4,
-    "p": 2,
-    "gf": 38,
-    "gc": 15,
     "propio": false
    },
    {
@@ -6515,34 +6607,34 @@ const EQUIPOS = [
    {
     "equipo": "A.D. MANUEL PELETEIRO",
     "pts": 13,
-    "pj": 11,
+    "pj": 12,
     "g": 4,
     "e": 1,
-    "p": 6,
+    "p": 7,
     "gf": 34,
-    "gc": 37,
+    "gc": 40,
     "propio": false
    },
    {
     "equipo": "ESCOLA DEPORTIVA O DOLMEN DE TORDOIA",
     "pts": 13,
-    "pj": 11,
+    "pj": 12,
     "g": 4,
     "e": 1,
-    "p": 6,
-    "gf": 36,
-    "gc": 40,
+    "p": 7,
+    "gf": 38,
+    "gc": 50,
     "propio": false
    },
    {
     "equipo": "AMIO S.D.",
     "pts": 12,
-    "pj": 11,
+    "pj": 12,
     "g": 4,
     "e": 0,
-    "p": 7,
-    "gf": 30,
-    "gc": 31,
+    "p": 8,
+    "gf": 32,
+    "gc": 37,
     "propio": false
    },
    {
@@ -6559,12 +6651,12 @@ const EQUIPOS = [
    {
     "equipo": "ATLETICO FATIMA",
     "pts": 10,
-    "pj": 11,
+    "pj": 12,
     "g": 3,
     "e": 1,
-    "p": 7,
-    "gf": 26,
-    "gc": 44,
+    "p": 8,
+    "gf": 27,
+    "gc": 52,
     "propio": false
    },
    {
@@ -6580,24 +6672,24 @@ const EQUIPOS = [
    },
    {
     "equipo": "E.F.M CONCELLO DE BOIRO \"B\"",
-    "pts": 2,
+    "pts": 4,
     "pj": 12,
-    "g": 0,
-    "e": 2,
+    "g": 1,
+    "e": 1,
     "p": 10,
-    "gf": 9,
+    "gf": 10,
     "gc": 59,
     "propio": true
    },
    {
     "equipo": "CIDADE DE RIBEIRA C.F. \"B\"",
-    "pts": 1,
+    "pts": 0,
     "pj": 12,
     "g": 0,
-    "e": 1,
-    "p": 11,
+    "e": 0,
+    "p": 12,
     "gf": 6,
-    "gc": 91,
+    "gc": 92,
     "propio": false
    }
   ],
@@ -6707,17 +6799,17 @@ const EQUIPOS = [
     "hora": "10:30",
     "local": true,
     "rival": "CIDADE DE RIBEIRA C.F. \"B\"",
-    "resultado": "",
-    "campo": "Vista Alegre - Boiro"
+    "resultado": "1-0",
+    "campo": ""
    },
    {
     "jornada": 13,
     "fecha": "2026-12-19",
-    "hora": "",
+    "hora": "10:00",
     "local": false,
     "rival": "A.D. NICRARIENSE",
     "resultado": "",
-    "campo": ""
+    "campo": "Cepelo-Negreira"
    },
    {
     "jornada": 14,
@@ -6876,24 +6968,24 @@ const EQUIPOS = [
   "competicion": "Infantil - 1ª Futgal · Santiago",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991288&codcompeticion=26991286",
   "escudos": {
-   "VICTORIA F.C. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000600738_Victoria_FC.jpg",
-   "E.F. LALIN \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg",
-   "E.D.S. SANTA MARTA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932995_Escudo_JPEG.jpg",
-   "S.D. VILLESTRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001041063_CEE6374B_41AB_4193_9B06_BF6B0D94B4B1.jpeg",
-   "E.F.M CONCELLO DE BOIRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg",
-   "CIDADE DE RIBEIRA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932504_Escudo_Cidade_de_Ribeira_bis.jpg",
-   "S.R. CALO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001666392_escudo_cl__sico.png",
    "ESCOLA DEPORTIVA O DOLMEN DE TORDOIA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001008000_Escudo_O_Dolmen.jpg",
-   "VEDRA-BOQUEIXÓN ESCOLA DEPORTIVA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001218635_Vedra_Boqueixon_ED.png",
-   "AMIO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG",
-   "A.D. MANUEL PELETEIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000659357_LOGO_ADM.png",
-   "ULLA PONTECESURES C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000276_ULLA_CF.jpg",
-   "BERTAMIRANS F.C. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001606570_escudo_bertamirans__1_.png",
+   "VICTORIA F.C. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000600738_Victoria_FC.jpg",
    "A.D. NICRARIENSE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000668205_logo_JPEG.jpg",
+   "E.F.M CONCELLO DE BOIRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg",
+   "AMIO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG",
+   "E.D.S. SANTA MARTA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932995_Escudo_JPEG.jpg",
+   "E.F. LALIN \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg",
+   "BERTAMIRANS F.C. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001606570_escudo_bertamirans__1_.png",
+   "CIDADE DE RIBEIRA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932504_Escudo_Cidade_de_Ribeira_bis.jpg",
    "S.D. COMPOSTELA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001010839_logo___copia.jpg",
-   "ATLETICO FATIMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png"
+   "ATLETICO FATIMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png",
+   "VEDRA-BOQUEIXÓN ESCOLA DEPORTIVA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001218635_Vedra_Boqueixon_ED.png",
+   "ULLA PONTECESURES C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000276_ULLA_CF.jpg",
+   "S.D. VILLESTRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001041063_CEE6374B_41AB_4193_9B06_BF6B0D94B4B1.jpeg",
+   "A.D. MANUEL PELETEIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000659357_LOGO_ADM.png",
+   "S.R. CALO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001666392_escudo_cl__sico.png"
   },
-  "descargado": "2026-12-12T11:07"
+  "descargado": "2026-12-16T01:11"
  },
  {
   "id": "infantil-c",
@@ -9298,24 +9390,24 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "CROCHA BALOMPE C.F. - LEVANTE",
-    "pts": 18,
-    "pj": 6,
+    "pts": 19,
+    "pj": 7,
     "g": 6,
-    "e": 0,
+    "e": 1,
     "p": 0,
-    "gf": 40,
-    "gc": 9,
+    "gf": 44,
+    "gc": 13,
     "propio": false
    },
    {
     "equipo": "C.D. ROIS",
-    "pts": 15,
-    "pj": 6,
+    "pts": 16,
+    "pj": 7,
     "g": 5,
-    "e": 0,
+    "e": 1,
     "p": 1,
-    "gf": 25,
-    "gc": 6,
+    "gf": 29,
+    "gc": 10,
     "propio": false
    },
    {
@@ -9496,7 +9588,7 @@ const EQUIPOS = [
    {
     "jornada": 8,
     "fecha": "2026-12-19",
-    "hora": "",
+    "hora": "11:00",
     "local": false,
     "rival": "CORDEIRO C.F.",
     "resultado": "",
@@ -9634,18 +9726,18 @@ const EQUIPOS = [
   "escudos": {
    "S.D. ESCLAVITUD": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001303_Esclavitud.jpg",
    "C.D. ROIS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001016821_Escudo_25ANIV.jpg",
+   "CROCHA BALOMPE C.F. - LEVANTE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028681_ESCUDO_CROCHA.jpg",
+   "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
    "PORTO DO SON C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001701458_porto_do_son.jpg",
    "BERTAMIRANS F.C. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001606570_escudo_bertamirans__1_.png",
-   "BASTAVALES U.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001294_Bastavales.jpg",
-   "ATLETICO OLEIROS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001119543_ESC_ATL_TICO_OLEIROS.png",
-   "C.C.D. TARAGOÑA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001211323_CCD_Logo.jpg",
-   "C.F. NOIA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001349346_escudo_noia1.png",
    "CORDEIRO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000890384_escudo_Cordeiro_CF.png",
    "E.F.M CONCELLO DE BOIRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg",
-   "CROCHA BALOMPE C.F. - LEVANTE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028681_ESCUDO_CROCHA.jpg",
-   "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png"
+   "C.C.D. TARAGOÑA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001211323_CCD_Logo.jpg",
+   "C.F. NOIA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001349346_escudo_noia1.png",
+   "BASTAVALES U.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001294_Bastavales.jpg",
+   "ATLETICO OLEIROS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001119543_ESC_ATL_TICO_OLEIROS.png"
   },
-  "descargado": "2026-12-13T02:55"
+  "descargado": "2026-12-16T01:11"
  },
  {
   "id": "benjamin-c",
@@ -9863,8 +9955,8 @@ const EQUIPOS = [
    },
    {
     "jornada": 9,
-    "fecha": "2026-12-19",
-    "hora": "",
+    "fecha": "2026-12-16",
+    "hora": "18:00",
     "local": true,
     "rival": "C.D. UNION",
     "resultado": "",
@@ -9876,16 +9968,16 @@ const EQUIPOS = [
   "escudos": {
    "E.F.M CONCELLO DE BOIRO \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg",
    "C.D. UNION": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932451_escudo_color.png",
-   "S.D. XUVENTÚ AGUIÑO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
-   "CARREIRA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000806424_IMG_20190717_160949.jpg",
    "CROCHA BALOMPÉ C.F. - PONIENTE \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000028681_ESCUDO_CROCHA.jpg",
    "PUEBLA F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000808184_FB_IMG_1437832053515.jpg",
+   "C.C.D. TARAGOÑA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001211323_CCD_Logo.jpg",
+   "PORTO DO SON C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001701458_porto_do_son.jpg",
    "C.D. ROIS \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001016821_Escudo_25ANIV.jpg",
    "CIDADE DE RIBEIRA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932504_Escudo_Cidade_de_Ribeira_bis.jpg",
-   "C.C.D. TARAGOÑA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001211323_CCD_Logo.jpg",
-   "PORTO DO SON C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001701458_porto_do_son.jpg"
+   "S.D. XUVENTÚ AGUIÑO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
+   "CARREIRA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000806424_IMG_20190717_160949.jpg"
   },
-  "descargado": "2026-12-13T02:55"
+  "descargado": "2026-12-16T01:12"
  },
  {
   "id": "prebenjamin-a",
@@ -9917,12 +10009,12 @@ const EQUIPOS = [
    {
     "equipo": "C.D. CONXO SANTIAGO",
     "pts": 21,
-    "pj": 7,
+    "pj": 8,
     "g": 7,
     "e": 0,
-    "p": 0,
+    "p": 1,
     "gf": 22,
-    "gc": 1,
+    "gc": 2,
     "propio": false
    },
    {
@@ -9948,6 +10040,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "ATLETICO FATIMA",
+    "pts": 10,
+    "pj": 8,
+    "g": 3,
+    "e": 1,
+    "p": 4,
+    "gf": 6,
+    "gc": 8,
+    "propio": false
+   },
+   {
     "equipo": "S.R. CALO",
     "pts": 10,
     "pj": 8,
@@ -9956,17 +10059,6 @@ const EQUIPOS = [
     "p": 4,
     "gf": 9,
     "gc": 14,
-    "propio": false
-   },
-   {
-    "equipo": "ATLETICO FATIMA",
-    "pts": 7,
-    "pj": 7,
-    "g": 2,
-    "e": 1,
-    "p": 4,
-    "gf": 5,
-    "gc": 8,
     "propio": false
    },
    {
@@ -10077,7 +10169,7 @@ const EQUIPOS = [
    {
     "jornada": 10,
     "fecha": "2026-12-19",
-    "hora": "",
+    "hora": "17:00",
     "local": false,
     "rival": "S.D. VILLESTRO",
     "resultado": "",
@@ -10131,7 +10223,7 @@ const EQUIPOS = [
    "C.D. CONXO SANTIAGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg",
    "S.R. CALO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001666392_escudo_cl__sico.png"
   },
-  "descargado": "2026-12-13T02:55"
+  "descargado": "2026-12-16T01:12"
  },
  {
   "id": "prebenjamin-b",
