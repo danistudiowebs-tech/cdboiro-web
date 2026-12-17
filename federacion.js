@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-17T09:51";
+const ACTUALIZADO = "2026-12-17T16:35";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2626,7 +2626,7 @@ const EQUIPOS = [
    "CORUXO F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001059_CORUXO.jpg",
    "C.D. CHOCO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001007492_Logo_CD_Choco_sin_fondo__2_.jpg"
   },
-  "descargado": "2026-12-16T12:24"
+  "descargado": "2026-12-17T16:34"
  },
  {
   "id": "femenino-a",
@@ -3066,7 +3066,7 @@ const EQUIPOS = [
    "VICTORIA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000004135_victoriacfblanco.jpg",
    "ORZAN S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000881577_escudo_orzan.png"
   },
-  "descargado": "2026-12-16T12:24"
+  "descargado": "2026-12-17T16:35"
  },
  {
   "id": "femenino-b",
@@ -7425,7 +7425,7 @@ const EQUIPOS = [
    "S.D. VILLESTRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001041063_CEE6374B_41AB_4193_9B06_BF6B0D94B4B1.jpeg",
    "MILLADOIRO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000914349_escudo_milladoiro.jpg"
   },
-  "descargado": "2026-12-16T12:25"
+  "descargado": "2026-12-17T16:35"
  },
  {
   "id": "infantil-d",
@@ -7798,7 +7798,7 @@ const EQUIPOS = [
    "C.F. NOIA \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001349346_escudo_noia1.png",
    "BERTAMIRANS F.C. \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001606570_escudo_bertamirans__1_.png"
   },
-  "descargado": "2026-12-16T12:25"
+  "descargado": "2026-12-17T16:35"
  },
  {
   "id": "alevin-a",
@@ -10414,6 +10414,6 @@ const EQUIPOS = [
    "ATLETICO OLEIROS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001119543_ESC_ATL_TICO_OLEIROS.png",
    "E.F.M CONCELLO DE BOIRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg"
   },
-  "descargado": "2026-12-16T12:25"
+  "descargado": "2026-12-17T16:35"
  }
 ];
