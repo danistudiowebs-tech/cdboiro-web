@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-17T21:15";
+const ACTUALIZADO = "2026-12-18T00:38";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -5022,7 +5022,7 @@ const EQUIPOS = [
    "CIDADE DE RIBEIRA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932504_Escudo_Cidade_de_Ribeira_bis.jpg",
    "PONTEVEDRA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001003273_pontevedra_plano.jpg"
   },
-  "descargado": "2026-12-17T02:24"
+  "descargado": "2026-12-18T00:37"
  },
  {
   "id": "cadete-b",
@@ -5530,7 +5530,7 @@ const EQUIPOS = [
    "AMIO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG",
    "C.D. CONXO SANTIAGO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg"
   },
-  "descargado": "2026-12-17T02:25"
+  "descargado": "2026-12-18T00:37"
  },
  {
   "id": "cadete-c",
@@ -5982,7 +5982,7 @@ const EQUIPOS = [
    "S.D. ESCLAVITUD": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001303_Esclavitud.jpg",
    "C.C.D. TARAGOÑA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001211323_CCD_Logo.jpg"
   },
-  "descargado": "2026-12-17T02:26"
+  "descargado": "2026-12-18T00:38"
  },
  {
   "id": "infantil-a",
@@ -8918,7 +8918,7 @@ const EQUIPOS = [
    "CIDADE DE RIBEIRA C.F. \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932504_Escudo_Cidade_de_Ribeira_bis.jpg",
    "S.D. ABANQUEIRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001004288_Screenshot_20220621_222918.jpg"
   },
-  "descargado": "2026-12-17T02:25"
+  "descargado": "2026-12-18T00:37"
  },
  {
   "id": "benjamin-a",
@@ -9355,7 +9355,7 @@ const EQUIPOS = [
    "ATLETICO FATIMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png",
    "S.D. COMPOSTELA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001010839_logo___copia.jpg"
   },
-  "descargado": "2026-12-17T02:25"
+  "descargado": "2026-12-18T00:38"
  },
  {
   "id": "benjamin-b",
