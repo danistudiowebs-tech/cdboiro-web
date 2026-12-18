@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-18T00:38";
+const ACTUALIZADO = "2026-12-18T13:54";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -388,8 +388,8 @@ const EQUIPOS = [
    },
    {
     "jornada": 17,
-    "fecha": "2027-01-10",
-    "hora": "",
+    "fecha": "2027-01-09",
+    "hora": "17:30",
     "local": false,
     "rival": "ATLETICO ARTEIXO",
     "resultado": "",
@@ -2062,7 +2062,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-17T09:50"
+  "descargado": "2026-12-18T13:53"
  },
  {
   "id": "juvenil-a",
@@ -6485,7 +6485,7 @@ const EQUIPOS = [
    "S.D. COMPOSTELA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001010839_logo___copia.jpg",
    "E.F.M CONCELLO DE BOIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg"
   },
-  "descargado": "2026-12-17T09:49"
+  "descargado": "2026-12-18T13:52"
  },
  {
   "id": "infantil-b",
@@ -6985,7 +6985,7 @@ const EQUIPOS = [
    "A.D. MANUEL PELETEIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000659357_LOGO_ADM.png",
    "S.R. CALO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001666392_escudo_cl__sico.png"
   },
-  "descargado": "2026-12-17T09:50"
+  "descargado": "2026-12-18T13:53"
  },
  {
   "id": "infantil-c",
@@ -9737,7 +9737,7 @@ const EQUIPOS = [
    "BASTAVALES U.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001294_Bastavales.jpg",
    "ATLETICO OLEIROS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001119543_ESC_ATL_TICO_OLEIROS.png"
   },
-  "descargado": "2026-12-17T09:50"
+  "descargado": "2026-12-18T13:53"
  },
  {
   "id": "benjamin-c",
@@ -9965,7 +9965,7 @@ const EQUIPOS = [
   ],
   "competicion": "Benjamin F-8 - Tercera Futgal · Santiago| Grupo 1>Fase Previa",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991195&codcompeticion=26991185",
-  "descargado": "2026-12-17T09:51"
+  "descargado": "2026-12-18T13:53"
  },
  {
   "id": "prebenjamin-a",
@@ -10211,7 +10211,7 @@ const EQUIPOS = [
    "C.D. CONXO SANTIAGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg",
    "S.R. CALO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001666392_escudo_cl__sico.png"
   },
-  "descargado": "2026-12-17T09:51"
+  "descargado": "2026-12-18T13:54"
  },
  {
   "id": "prebenjamin-b",
