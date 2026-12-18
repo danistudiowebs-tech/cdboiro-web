@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-18T18:55";
+const ACTUALIZADO = "2026-12-18T22:48";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -3515,7 +3515,7 @@ const EQUIPOS = [
    "C.D. ROIS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001016821_Escudo_25ANIV.jpg",
    "MILLADOIRO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000914349_escudo_milladoiro.jpg"
   },
-  "descargado": "2026-12-17T21:14"
+  "descargado": "2026-12-18T22:47"
  },
  {
   "id": "juvenil-b",
@@ -4023,7 +4023,7 @@ const EQUIPOS = [
    "ESCOLA ESTRADA FUTBOL BASE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000639247_ESCU_ESCO.jpg",
    "ATLETICO FATIMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png"
   },
-  "descargado": "2026-12-17T21:14"
+  "descargado": "2026-12-18T22:48"
  },
  {
   "id": "juvenil-c",
@@ -4518,7 +4518,7 @@ const EQUIPOS = [
    "AMIO S.D. \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG",
    "C.D. DODRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000888594_escudo_dodro.jpg"
   },
-  "descargado": "2026-12-17T21:15"
+  "descargado": "2026-12-18T22:48"
  },
  {
   "id": "cadete-a",
@@ -8235,7 +8235,7 @@ const EQUIPOS = [
    "C.F. NOIA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001349346_escudo_noia1.png",
    "ESCOLA ESTRADA FUTBOL BASE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000639247_ESCU_ESCO.jpg"
   },
-  "descargado": "2026-12-17T21:13"
+  "descargado": "2026-12-18T22:47"
  },
  {
   "id": "alevin-b",
@@ -8676,7 +8676,7 @@ const EQUIPOS = [
    "C.C.D. TARAGOÑA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001211323_CCD_Logo.jpg",
    "PORTO DO SON C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001701458_porto_do_son.jpg"
   },
-  "descargado": "2026-12-17T21:14"
+  "descargado": "2026-12-18T22:48"
  },
  {
   "id": "alevin-c",
