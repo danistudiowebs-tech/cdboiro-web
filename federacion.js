@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-18T22:48";
+const ACTUALIZADO = "2026-12-19T02:11";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -5022,7 +5022,7 @@ const EQUIPOS = [
    "CIDADE DE RIBEIRA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932504_Escudo_Cidade_de_Ribeira_bis.jpg",
    "PONTEVEDRA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001003273_pontevedra_plano.jpg"
   },
-  "descargado": "2026-12-18T00:37"
+  "descargado": "2026-12-19T02:10"
  },
  {
   "id": "cadete-b",
@@ -5128,6 +5128,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "ULLA PONTECESURES C.F.",
+    "pts": 20,
+    "pj": 13,
+    "g": 6,
+    "e": 2,
+    "p": 5,
+    "gf": 36,
+    "gc": 23,
+    "propio": false
+   },
+   {
     "equipo": "MILLADOIRO S.D.",
     "pts": 19,
     "pj": 12,
@@ -5139,25 +5150,14 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "ULLA PONTECESURES C.F.",
-    "pts": 17,
-    "pj": 12,
-    "g": 5,
-    "e": 2,
-    "p": 5,
-    "gf": 32,
-    "gc": 22,
-    "propio": false
-   },
-   {
     "equipo": "S.D. NEGREIRA",
     "pts": 14,
-    "pj": 12,
+    "pj": 13,
     "g": 4,
     "e": 2,
-    "p": 6,
-    "gf": 23,
-    "gc": 31,
+    "p": 7,
+    "gf": 24,
+    "gc": 35,
     "propio": false
    },
    {
@@ -5530,7 +5530,7 @@ const EQUIPOS = [
    "AMIO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG",
    "C.D. CONXO SANTIAGO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg"
   },
-  "descargado": "2026-12-18T00:37"
+  "descargado": "2026-12-19T02:10"
  },
  {
   "id": "cadete-c",
@@ -5619,13 +5619,13 @@ const EQUIPOS = [
    },
    {
     "equipo": "C.D. UNION",
-    "pts": 17,
-    "pj": 9,
+    "pts": 18,
+    "pj": 10,
     "g": 5,
-    "e": 2,
+    "e": 3,
     "p": 2,
-    "gf": 26,
-    "gc": 15,
+    "gf": 29,
+    "gc": 18,
     "propio": false
    },
    {
@@ -5684,6 +5684,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "CIDADE DE RIBEIRA C.F. \"B\"",
+    "pts": 7,
+    "pj": 10,
+    "g": 2,
+    "e": 1,
+    "p": 7,
+    "gf": 18,
+    "gc": 33,
+    "propio": false
+   },
+   {
     "equipo": "PUEBLA F.C.",
     "pts": 7,
     "pj": 9,
@@ -5703,17 +5714,6 @@ const EQUIPOS = [
     "p": 7,
     "gf": 18,
     "gc": 29,
-    "propio": false
-   },
-   {
-    "equipo": "CIDADE DE RIBEIRA C.F. \"B\"",
-    "pts": 6,
-    "pj": 9,
-    "g": 2,
-    "e": 0,
-    "p": 7,
-    "gf": 15,
-    "gc": 30,
     "propio": false
    },
    {
@@ -5982,7 +5982,7 @@ const EQUIPOS = [
    "S.D. ESCLAVITUD": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001303_Esclavitud.jpg",
    "C.C.D. TARAGOÑA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001211323_CCD_Logo.jpg"
   },
-  "descargado": "2026-12-18T00:38"
+  "descargado": "2026-12-19T02:11"
  },
  {
   "id": "infantil-a",
@@ -8918,7 +8918,7 @@ const EQUIPOS = [
    "CIDADE DE RIBEIRA C.F. \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932504_Escudo_Cidade_de_Ribeira_bis.jpg",
    "S.D. ABANQUEIRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001004288_Screenshot_20220621_222918.jpg"
   },
-  "descargado": "2026-12-18T00:37"
+  "descargado": "2026-12-19T02:11"
  },
  {
   "id": "benjamin-a",
@@ -9355,7 +9355,7 @@ const EQUIPOS = [
    "ATLETICO FATIMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png",
    "S.D. COMPOSTELA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001010839_logo___copia.jpg"
   },
-  "descargado": "2026-12-18T00:38"
+  "descargado": "2026-12-19T02:11"
  },
  {
   "id": "benjamin-b",
