@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-19T02:11";
+const ACTUALIZADO = "2026-12-19T07:56";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2062,7 +2062,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-18T13:53"
+  "descargado": "2026-12-19T07:55"
  },
  {
   "id": "juvenil-a",
@@ -6485,7 +6485,7 @@ const EQUIPOS = [
    "S.D. COMPOSTELA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001010839_logo___copia.jpg",
    "E.F.M CONCELLO DE BOIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg"
   },
-  "descargado": "2026-12-18T13:52"
+  "descargado": "2026-12-19T07:54"
  },
  {
   "id": "infantil-b",
@@ -6985,7 +6985,7 @@ const EQUIPOS = [
    "A.D. MANUEL PELETEIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000659357_LOGO_ADM.png",
    "S.R. CALO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001666392_escudo_cl__sico.png"
   },
-  "descargado": "2026-12-18T13:53"
+  "descargado": "2026-12-19T07:55"
  },
  {
   "id": "infantil-c",
@@ -9401,12 +9401,12 @@ const EQUIPOS = [
    },
    {
     "equipo": "C.D. ROIS",
-    "pts": 16,
-    "pj": 7,
-    "g": 5,
+    "pts": 19,
+    "pj": 8,
+    "g": 6,
     "e": 1,
     "p": 1,
-    "gf": 29,
+    "gf": 33,
     "gc": 10,
     "propio": false
    },
@@ -9455,17 +9455,6 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "S.D. ESCLAVITUD",
-    "pts": 9,
-    "pj": 7,
-    "g": 2,
-    "e": 3,
-    "p": 2,
-    "gf": 13,
-    "gc": 15,
-    "propio": false
-   },
-   {
     "equipo": "ATLETICO OLEIROS",
     "pts": 8,
     "pj": 7,
@@ -9474,6 +9463,17 @@ const EQUIPOS = [
     "p": 3,
     "gf": 18,
     "gc": 34,
+    "propio": false
+   },
+   {
+    "equipo": "S.D. ESCLAVITUD",
+    "pts": 9,
+    "pj": 8,
+    "g": 2,
+    "e": 3,
+    "p": 3,
+    "gf": 13,
+    "gc": 19,
     "propio": false
    },
    {
@@ -9737,7 +9737,7 @@ const EQUIPOS = [
    "BASTAVALES U.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001294_Bastavales.jpg",
    "ATLETICO OLEIROS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001119543_ESC_ATL_TICO_OLEIROS.png"
   },
-  "descargado": "2026-12-18T13:53"
+  "descargado": "2026-12-19T07:55"
  },
  {
   "id": "benjamin-c",
@@ -9965,7 +9965,7 @@ const EQUIPOS = [
   ],
   "competicion": "Benjamin F-8 - Tercera Futgal · Santiago| Grupo 1>Fase Previa",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991195&codcompeticion=26991185",
-  "descargado": "2026-12-18T13:53"
+  "descargado": "2026-12-19T07:56"
  },
  {
   "id": "prebenjamin-a",
@@ -10211,7 +10211,7 @@ const EQUIPOS = [
    "C.D. CONXO SANTIAGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg",
    "S.R. CALO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001666392_escudo_cl__sico.png"
   },
-  "descargado": "2026-12-18T13:54"
+  "descargado": "2026-12-19T07:56"
  },
  {
   "id": "prebenjamin-b",
