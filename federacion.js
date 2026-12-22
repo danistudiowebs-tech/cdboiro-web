@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-22T16:47";
+const ACTUALIZADO = "2026-12-22T21:59";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -388,8 +388,8 @@ const EQUIPOS = [
    },
    {
     "jornada": 17,
-    "fecha": "2027-01-09",
-    "hora": "17:30",
+    "fecha": "2027-01-10",
+    "hora": "17:00",
     "local": false,
     "rival": "ATLETICO ARTEIXO",
     "resultado": "",
@@ -552,8 +552,6 @@ const EQUIPOS = [
   "competicion": "Tercera Federación · Grupo 1",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991073&codcompeticion=26991072",
   "escudos": {
-   "ATLETICO ARTEIXO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001414249_Escudo_Arteixo.png",
-   "C.D. BOIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001565_Boiro_CD.jpg",
    "ATL. CORUÑA MONTAÑEROS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000889647_AtleticoCorunaMonta.png",
    "CELTIGA F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000940110_ESCUDO_CELTIGA.jpg",
    "S.D. SARRIANA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001110750_E6082747_76A3_4983_8DE7_95EBE1B68ED7.jpeg",
@@ -569,7 +567,9 @@ const EQUIPOS = [
    "C.D. ARENTEIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000913820_cda2.png",
    "SILVA S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001103292_escudo_rfgf.jpg",
    "PONTEVEDRA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001003273_pontevedra_plano.jpg",
-   "VIVEIRO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000022403_ESCUDO_VIVEIRO_C.F..png"
+   "VIVEIRO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000022403_ESCUDO_VIVEIRO_C.F..png",
+   "ATLETICO ARTEIXO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001414249_Escudo_Arteixo.png",
+   "C.D. BOIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001565_Boiro_CD.jpg"
   },
   "actas": {
    "1": {
@@ -2150,7 +2150,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-22T01:25"
+  "descargado": "2026-12-22T21:59"
  },
  {
   "id": "juvenil-a",
@@ -5618,7 +5618,7 @@ const EQUIPOS = [
    "S.D. NEGREIRA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001574_negreira.jpg",
    "AMIO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG"
   },
-  "descargado": "2026-12-21T18:58"
+  "descargado": "2026-12-22T21:58"
  },
  {
   "id": "cadete-c",
@@ -6070,7 +6070,7 @@ const EQUIPOS = [
    "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
    "CIDADE DE RIBEIRA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932504_Escudo_Cidade_de_Ribeira_bis.jpg"
   },
-  "descargado": "2026-12-21T18:58"
+  "descargado": "2026-12-22T21:58"
  },
  {
   "id": "infantil-a",
@@ -8389,6 +8389,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "C.C.D. TARAGOÑA",
+    "pts": 18,
+    "pj": 9,
+    "g": 5,
+    "e": 3,
+    "p": 1,
+    "gf": 47,
+    "gc": 32,
+    "propio": false
+   },
+   {
     "equipo": "A.D. NICRARIENSE",
     "pts": 17,
     "pj": 9,
@@ -8397,17 +8408,6 @@ const EQUIPOS = [
     "p": 2,
     "gf": 36,
     "gc": 17,
-    "propio": false
-   },
-   {
-    "equipo": "C.C.D. TARAGOÑA",
-    "pts": 15,
-    "pj": 8,
-    "g": 4,
-    "e": 3,
-    "p": 1,
-    "gf": 43,
-    "gc": 29,
     "propio": false
    },
    {
@@ -8435,12 +8435,12 @@ const EQUIPOS = [
    {
     "equipo": "PORTO DO SON C.F.",
     "pts": 12,
-    "pj": 8,
+    "pj": 9,
     "g": 4,
     "e": 0,
-    "p": 4,
-    "gf": 17,
-    "gc": 31,
+    "p": 5,
+    "gf": 20,
+    "gc": 35,
     "propio": false
    },
    {
@@ -8764,7 +8764,7 @@ const EQUIPOS = [
    "CARREIRA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000806424_IMG_20190717_160949.jpg",
    "ULLA PONTECESURES C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000276_ULLA_CF.jpg"
   },
-  "descargado": "2026-12-21T18:57"
+  "descargado": "2026-12-22T21:57"
  },
  {
   "id": "alevin-c",
@@ -8994,7 +8994,7 @@ const EQUIPOS = [
   ],
   "competicion": "Alevin F-7 - Tercera Futgal · Santiago| Grupo 1>Fase Previa",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991649&codcompeticion=26991642",
-  "descargado": "2026-12-21T18:58"
+  "descargado": "2026-12-22T21:58"
  },
  {
   "id": "benjamin-a",
@@ -9431,7 +9431,7 @@ const EQUIPOS = [
    "ATLETICO FATIMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png",
    "S.D. COMPOSTELA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001010839_logo___copia.jpg"
   },
-  "descargado": "2026-12-22T01:25"
+  "descargado": "2026-12-22T21:59"
  },
  {
   "id": "benjamin-b",
