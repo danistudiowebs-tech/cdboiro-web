@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-22T01:26";
+const ACTUALIZADO = "2026-12-22T08:55";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2252,6 +2252,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "CORUXO F.C.",
+    "pts": 25,
+    "pj": 16,
+    "g": 6,
+    "e": 7,
+    "p": 3,
+    "gf": 30,
+    "gc": 27,
+    "propio": false
+   },
+   {
     "equipo": "ATL. CORUÑA MONTAÑEROS C.F.",
     "pts": 25,
     "pj": 16,
@@ -2285,25 +2296,14 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "CORUXO F.C.",
-    "pts": 22,
-    "pj": 15,
-    "g": 5,
-    "e": 7,
-    "p": 3,
-    "gf": 28,
-    "gc": 26,
-    "propio": false
-   },
-   {
     "equipo": "C.D. CHOCO",
     "pts": 21,
-    "pj": 15,
+    "pj": 16,
     "g": 6,
     "e": 3,
-    "p": 6,
-    "gf": 20,
-    "gc": 20,
+    "p": 7,
+    "gf": 21,
+    "gc": 22,
     "propio": false
    },
    {
@@ -2714,7 +2714,7 @@ const EQUIPOS = [
    "AROSA S.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011661351_ESCUDO_AROSA_SC.png",
    "R.C. DEPORTIVO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001196017_ESCUDO_DEPOR.png"
   },
-  "descargado": "2026-12-20T13:20"
+  "descargado": "2026-12-22T08:54"
  },
  {
   "id": "femenino-a",
@@ -2802,10 +2802,10 @@ const EQUIPOS = [
    },
    {
     "equipo": "ORZAN S.D.",
-    "pts": 23,
-    "pj": 13,
+    "pts": 24,
+    "pj": 14,
     "g": 7,
-    "e": 2,
+    "e": 3,
     "p": 4,
     "gf": 16,
     "gc": 15,
@@ -2829,16 +2829,16 @@ const EQUIPOS = [
     "g": 6,
     "e": 2,
     "p": 6,
-    "gf": 15,
+    "gf": 16,
     "gc": 20,
     "propio": false
    },
    {
     "equipo": "E.F.M CONCELLO DE BOIRO",
-    "pts": 16,
-    "pj": 13,
+    "pts": 17,
+    "pj": 14,
     "g": 5,
-    "e": 1,
+    "e": 2,
     "p": 7,
     "gf": 17,
     "gc": 27,
@@ -2863,7 +2863,7 @@ const EQUIPOS = [
     "e": 1,
     "p": 9,
     "gf": 15,
-    "gc": 36,
+    "gc": 37,
     "propio": false
    },
    {
@@ -3015,7 +3015,7 @@ const EQUIPOS = [
     "hora": "16:15",
     "local": true,
     "rival": "ORZAN S.D.",
-    "resultado": "",
+    "resultado": "0-0",
     "campo": ""
    },
    {
@@ -3154,7 +3154,7 @@ const EQUIPOS = [
    "VICTORIA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000004135_victoriacfblanco.jpg",
    "ORZAN S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000881577_escudo_orzan.png"
   },
-  "descargado": "2026-12-20T13:20"
+  "descargado": "2026-12-22T08:54"
  },
  {
   "id": "femenino-b",
@@ -3603,7 +3603,7 @@ const EQUIPOS = [
    "VICTORIA F.C. \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000600738_Victoria_FC.jpg",
    "ESCOLA DE FUTBOL LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg"
   },
-  "descargado": "2026-12-21T08:54"
+  "descargado": "2026-12-22T08:55"
  },
  {
   "id": "juvenil-b",
@@ -7513,7 +7513,7 @@ const EQUIPOS = [
    "MILLADOIRO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000914349_escudo_milladoiro.jpg",
    "C.F. NOIA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001349346_escudo_noia1.png"
   },
-  "descargado": "2026-12-21T08:53"
+  "descargado": "2026-12-22T08:54"
  },
  {
   "id": "infantil-d",
@@ -10041,7 +10041,7 @@ const EQUIPOS = [
   ],
   "competicion": "Benjamin F-8 - Tercera Futgal · Santiago| Grupo 1>Fase Previa",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991195&codcompeticion=26991185",
-  "descargado": "2026-12-20T13:19"
+  "descargado": "2026-12-22T08:53"
  },
  {
   "id": "prebenjamin-a",
@@ -10287,7 +10287,7 @@ const EQUIPOS = [
    "C.D. CONXO SANTIAGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg",
    "S.R. CALO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001666392_escudo_cl__sico.png"
   },
-  "descargado": "2026-12-20T13:20"
+  "descargado": "2026-12-22T08:54"
  },
  {
   "id": "prebenjamin-b",
