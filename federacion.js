@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-23T10:00";
+const ACTUALIZADO = "2026-12-23T22:00";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -4606,7 +4606,7 @@ const EQUIPOS = [
    "AMIO S.D. \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG",
    "C.D. DODRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000888594_escudo_dodro.jpg"
   },
-  "descargado": "2026-12-22T16:47"
+  "descargado": "2026-12-23T21:59"
  },
  {
   "id": "cadete-a",
@@ -4643,12 +4643,12 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "A.J. LEREZ",
-    "pts": 37,
-    "pj": 13,
-    "g": 12,
+    "pts": 40,
+    "pj": 14,
+    "g": 13,
     "e": 1,
     "p": 0,
-    "gf": 67,
+    "gf": 72,
     "gc": 14,
     "propio": false
    },
@@ -4776,12 +4776,12 @@ const EQUIPOS = [
    {
     "equipo": "E.D. AROUSA S.D.",
     "pts": 14,
-    "pj": 13,
+    "pj": 14,
     "g": 4,
     "e": 2,
-    "p": 7,
+    "p": 8,
     "gf": 31,
-    "gc": 27,
+    "gc": 32,
     "propio": false
    },
    {
@@ -5110,7 +5110,7 @@ const EQUIPOS = [
    "SALGUEIRIÑOS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001003381_escudo_salgue.jpg",
    "S.D. MONTEPORREIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934344_escudo_monteporreiro_web.png"
   },
-  "descargado": "2026-12-22T16:47"
+  "descargado": "2026-12-23T21:59"
  },
  {
   "id": "cadete-b",
@@ -5618,7 +5618,7 @@ const EQUIPOS = [
    "S.D. NEGREIRA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001574_negreira.jpg",
    "AMIO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG"
   },
-  "descargado": "2026-12-22T21:58"
+  "descargado": "2026-12-23T22:00"
  },
  {
   "id": "cadete-c",
@@ -8323,7 +8323,7 @@ const EQUIPOS = [
    "E.F. LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg",
    "C.D. CONXO SANTIAGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg"
   },
-  "descargado": "2026-12-22T16:47"
+  "descargado": "2026-12-23T21:59"
  },
  {
   "id": "alevin-b",
@@ -8764,7 +8764,7 @@ const EQUIPOS = [
    "CARREIRA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000806424_IMG_20190717_160949.jpg",
    "ULLA PONTECESURES C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000276_ULLA_CF.jpg"
   },
-  "descargado": "2026-12-22T21:57"
+  "descargado": "2026-12-23T22:00"
  },
  {
   "id": "alevin-c",
