@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-23T02:22";
+const ACTUALIZADO = "2026-12-23T10:00";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -3603,7 +3603,7 @@ const EQUIPOS = [
    "VICTORIA F.C. \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000600738_Victoria_FC.jpg",
    "ESCOLA DE FUTBOL LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg"
   },
-  "descargado": "2026-12-22T08:55"
+  "descargado": "2026-12-23T09:59"
  },
  {
   "id": "juvenil-b",
@@ -3644,13 +3644,13 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "ESCOLA ESTRADA FUTBOL BASE",
-    "pts": 36,
-    "pj": 12,
-    "g": 12,
+    "pts": 39,
+    "pj": 13,
+    "g": 13,
     "e": 0,
     "p": 0,
-    "gf": 70,
-    "gc": 7,
+    "gf": 84,
+    "gc": 8,
     "propio": false
    },
    {
@@ -3744,12 +3744,12 @@ const EQUIPOS = [
    {
     "equipo": "ATLETICO FATIMA",
     "pts": 15,
-    "pj": 12,
+    "pj": 13,
     "g": 5,
     "e": 0,
-    "p": 7,
-    "gf": 32,
-    "gc": 25,
+    "p": 8,
+    "gf": 33,
+    "gc": 39,
     "propio": false
    },
    {
@@ -4111,7 +4111,7 @@ const EQUIPOS = [
    "C.F. CIRE DE MELIDE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001634_Escudo_Cire.jpg",
    "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png"
   },
-  "descargado": "2026-12-22T16:46"
+  "descargado": "2026-12-23T09:59"
  },
  {
   "id": "juvenil-c",
@@ -7513,7 +7513,7 @@ const EQUIPOS = [
    "MILLADOIRO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000914349_escudo_milladoiro.jpg",
    "C.F. NOIA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001349346_escudo_noia1.png"
   },
-  "descargado": "2026-12-22T08:54"
+  "descargado": "2026-12-23T09:58"
  },
  {
   "id": "infantil-d",
@@ -7886,7 +7886,7 @@ const EQUIPOS = [
    "C.F. NOIA \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001349346_escudo_noia1.png",
    "BERTAMIRANS F.C. \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001606570_escudo_bertamirans__1_.png"
   },
-  "descargado": "2026-12-22T16:46"
+  "descargado": "2026-12-23T10:00"
  },
  {
   "id": "alevin-a",
@@ -10287,7 +10287,7 @@ const EQUIPOS = [
    "C.D. CONXO SANTIAGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg",
    "S.R. CALO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001666392_escudo_cl__sico.png"
   },
-  "descargado": "2026-12-22T08:54"
+  "descargado": "2026-12-23T09:59"
  },
  {
   "id": "prebenjamin-b",
@@ -10381,13 +10381,13 @@ const EQUIPOS = [
    },
    {
     "equipo": "S.D. XUVENTÚ AGUIÑO",
-    "pts": 6,
-    "pj": 6,
+    "pts": 7,
+    "pj": 7,
     "g": 2,
-    "e": 0,
+    "e": 1,
     "p": 4,
-    "gf": 5,
-    "gc": 11,
+    "gf": 6,
+    "gc": 12,
     "propio": false
    },
    {
@@ -10403,13 +10403,13 @@ const EQUIPOS = [
    },
    {
     "equipo": "C.C.D. TARAGOÑA",
-    "pts": 0,
-    "pj": 6,
+    "pts": 1,
+    "pj": 7,
     "g": 0,
-    "e": 0,
+    "e": 1,
     "p": 6,
-    "gf": 2,
-    "gc": 19,
+    "gf": 3,
+    "gc": 20,
     "propio": false
    }
   ],
@@ -10480,6 +10480,6 @@ const EQUIPOS = [
   ],
   "competicion": "Prebenjamin - Segunda Futgal · Santiago| 1ª Fase - Grupo 1",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991936&codcompeticion=26991921",
-  "descargado": "2026-12-22T16:46"
+  "descargado": "2026-12-23T10:00"
  }
 ];
