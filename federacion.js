@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-25T10:32";
+const ACTUALIZADO = "2026-12-26T09:59";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2714,7 +2714,7 @@ const EQUIPOS = [
    "AROSA S.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011661351_ESCUDO_AROSA_SC.png",
    "R.C. DEPORTIVO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001196017_ESCUDO_DEPOR.png"
   },
-  "descargado": "2026-12-24T10:22"
+  "descargado": "2026-12-26T09:59"
  },
  {
   "id": "femenino-a",
@@ -3154,7 +3154,7 @@ const EQUIPOS = [
    "VICTORIA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000004135_victoriacfblanco.jpg",
    "ORZAN S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000881577_escudo_orzan.png"
   },
-  "descargado": "2026-12-24T10:23"
+  "descargado": "2026-12-26T09:59"
  },
  {
   "id": "femenino-b",
@@ -6573,7 +6573,7 @@ const EQUIPOS = [
    "A.C.D. A SECA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000786422_New_Escudo_poco_peso.jpg",
    "ESCOLA ESTRADA FUTBOL BASE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000639247_ESCU_ESCO.jpg"
   },
-  "descargado": "2026-12-24T02:39"
+  "descargado": "2026-12-26T09:58"
  },
  {
   "id": "infantil-b",
@@ -7073,7 +7073,7 @@ const EQUIPOS = [
    "S.D. VILLESTRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001041063_CEE6374B_41AB_4193_9B06_BF6B0D94B4B1.jpeg",
    "AMIO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG"
   },
-  "descargado": "2026-12-24T02:39"
+  "descargado": "2026-12-26T09:58"
  },
  {
   "id": "infantil-c",
@@ -9431,7 +9431,7 @@ const EQUIPOS = [
    "ATLETICO FATIMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png",
    "S.D. COMPOSTELA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001010839_logo___copia.jpg"
   },
-  "descargado": "2026-12-24T02:39"
+  "descargado": "2026-12-26T09:58"
  },
  {
   "id": "benjamin-b",
