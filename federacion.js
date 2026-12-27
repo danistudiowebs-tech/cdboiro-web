@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-27T00:49";
+const ACTUALIZADO = "2026-12-27T07:16";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2714,7 +2714,7 @@ const EQUIPOS = [
    "AROSA S.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011661351_ESCUDO_AROSA_SC.png",
    "R.C. DEPORTIVO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001196017_ESCUDO_DEPOR.png"
   },
-  "descargado": "2026-12-26T09:59"
+  "descargado": "2026-12-27T07:15"
  },
  {
   "id": "femenino-a",
@@ -3154,7 +3154,7 @@ const EQUIPOS = [
    "VICTORIA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000004135_victoriacfblanco.jpg",
    "ORZAN S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000881577_escudo_orzan.png"
   },
-  "descargado": "2026-12-26T09:59"
+  "descargado": "2026-12-27T07:15"
  },
  {
   "id": "femenino-b",
@@ -7513,7 +7513,7 @@ const EQUIPOS = [
    "MILLADOIRO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000914349_escudo_milladoiro.jpg",
    "C.F. NOIA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001349346_escudo_noia1.png"
   },
-  "descargado": "2026-12-26T16:24"
+  "descargado": "2026-12-27T07:15"
  },
  {
   "id": "infantil-d",
@@ -9431,7 +9431,7 @@ const EQUIPOS = [
    "ATLETICO FATIMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png",
    "S.D. COMPOSTELA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001010839_logo___copia.jpg"
   },
-  "descargado": "2026-12-26T09:58"
+  "descargado": "2026-12-27T07:14"
  },
  {
   "id": "benjamin-b",
@@ -9813,7 +9813,7 @@ const EQUIPOS = [
    "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
    "E.F.M CONCELLO DE BOIRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg"
   },
-  "descargado": "2026-12-26T16:24"
+  "descargado": "2026-12-27T07:16"
  },
  {
   "id": "benjamin-c",
