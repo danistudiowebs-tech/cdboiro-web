@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-27T14:39";
+const ACTUALIZADO = "2026-12-27T19:48";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2150,7 +2150,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-27T00:48"
+  "descargado": "2026-12-27T19:47"
  },
  {
   "id": "juvenil-a",
@@ -5110,7 +5110,7 @@ const EQUIPOS = [
    "SALGUEIRIÑOS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001003381_escudo_salgue.jpg",
    "S.D. MONTEPORREIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934344_escudo_monteporreiro_web.png"
   },
-  "descargado": "2026-12-26T20:54"
+  "descargado": "2026-12-27T19:46"
  },
  {
   "id": "cadete-b",
@@ -5618,7 +5618,7 @@ const EQUIPOS = [
    "S.D. NEGREIRA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001574_negreira.jpg",
    "AMIO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG"
   },
-  "descargado": "2026-12-26T20:55"
+  "descargado": "2026-12-27T19:47"
  },
  {
   "id": "cadete-c",
@@ -6070,7 +6070,7 @@ const EQUIPOS = [
    "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
    "CIDADE DE RIBEIRA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932504_Escudo_Cidade_de_Ribeira_bis.jpg"
   },
-  "descargado": "2026-12-27T00:48"
+  "descargado": "2026-12-27T19:48"
  },
  {
   "id": "infantil-a",
@@ -8323,7 +8323,7 @@ const EQUIPOS = [
    "E.F. LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg",
    "C.D. CONXO SANTIAGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg"
   },
-  "descargado": "2026-12-26T20:55"
+  "descargado": "2026-12-27T19:47"
  },
  {
   "id": "alevin-b",
@@ -10480,6 +10480,6 @@ const EQUIPOS = [
   ],
   "competicion": "Prebenjamin - Segunda Futgal · Santiago| 1ª Fase - Grupo 1",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991936&codcompeticion=26991921",
-  "descargado": "2026-12-26T20:54"
+  "descargado": "2026-12-27T19:47"
  }
 ];
