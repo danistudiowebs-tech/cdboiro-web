@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-26T20:55";
+const ACTUALIZADO = "2026-12-27T00:49";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2150,7 +2150,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-25T10:32"
+  "descargado": "2026-12-27T00:48"
  },
  {
   "id": "juvenil-a",
@@ -6070,7 +6070,7 @@ const EQUIPOS = [
    "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
    "CIDADE DE RIBEIRA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932504_Escudo_Cidade_de_Ribeira_bis.jpg"
   },
-  "descargado": "2026-12-25T10:32"
+  "descargado": "2026-12-27T00:48"
  },
  {
   "id": "infantil-a",
@@ -6260,24 +6260,24 @@ const EQUIPOS = [
    },
    {
     "equipo": "U.C. CEE",
-    "pts": 4,
-    "pj": 13,
-    "g": 1,
+    "pts": 7,
+    "pj": 14,
+    "g": 2,
     "e": 1,
     "p": 11,
-    "gf": 12,
-    "gc": 79,
+    "gf": 16,
+    "gc": 81,
     "propio": false
    },
    {
     "equipo": "JUV. CAMBADOS",
     "pts": 0,
-    "pj": 13,
+    "pj": 14,
     "g": 0,
     "e": 0,
-    "p": 13,
-    "gf": 4,
-    "gc": 123,
+    "p": 14,
+    "gf": 6,
+    "gc": 127,
     "propio": false
    }
   ],
@@ -6573,7 +6573,7 @@ const EQUIPOS = [
    "A.C.D. A SECA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000786422_New_Escudo_poco_peso.jpg",
    "ESCOLA ESTRADA FUTBOL BASE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000639247_ESCU_ESCO.jpg"
   },
-  "descargado": "2026-12-26T09:58"
+  "descargado": "2026-12-27T00:49"
  },
  {
   "id": "infantil-b",
@@ -7073,7 +7073,7 @@ const EQUIPOS = [
    "S.D. VILLESTRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001041063_CEE6374B_41AB_4193_9B06_BF6B0D94B4B1.jpeg",
    "AMIO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG"
   },
-  "descargado": "2026-12-26T09:58"
+  "descargado": "2026-12-27T00:49"
  },
  {
   "id": "infantil-c",
@@ -8764,7 +8764,7 @@ const EQUIPOS = [
    "CARREIRA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000806424_IMG_20190717_160949.jpg",
    "ULLA PONTECESURES C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000276_ULLA_CF.jpg"
   },
-  "descargado": "2026-12-25T10:31"
+  "descargado": "2026-12-27T00:48"
  },
  {
   "id": "alevin-c",
@@ -8994,7 +8994,7 @@ const EQUIPOS = [
   ],
   "competicion": "Alevin F-7 - Tercera Futgal · Santiago| Grupo 1>Fase Previa",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991649&codcompeticion=26991642",
-  "descargado": "2026-12-25T10:32"
+  "descargado": "2026-12-27T00:49"
  },
  {
   "id": "benjamin-a",
