@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-31T02:43";
+const ACTUALIZADO = "2026-12-31T10:56";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2150,7 +2150,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-30T15:10"
+  "descargado": "2026-12-31T10:56"
  },
  {
   "id": "juvenil-a",
@@ -4606,7 +4606,7 @@ const EQUIPOS = [
    "AMIO S.D. \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG",
    "C.D. DODRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000888594_escudo_dodro.jpg"
   },
-  "descargado": "2026-12-30T06:26"
+  "descargado": "2026-12-31T10:54"
  },
  {
   "id": "cadete-a",
@@ -5110,7 +5110,7 @@ const EQUIPOS = [
    "SALGUEIRIÑOS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001003381_escudo_salgue.jpg",
    "S.D. MONTEPORREIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934344_escudo_monteporreiro_web.png"
   },
-  "descargado": "2026-12-30T15:09"
+  "descargado": "2026-12-31T10:55"
  },
  {
   "id": "cadete-b",
@@ -7886,7 +7886,7 @@ const EQUIPOS = [
    "C.F. NOIA \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001349346_escudo_noia1.png",
    "BERTAMIRANS F.C. \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001606570_escudo_bertamirans__1_.png"
   },
-  "descargado": "2026-12-30T06:26"
+  "descargado": "2026-12-31T10:55"
  },
  {
   "id": "alevin-a",
@@ -9813,7 +9813,7 @@ const EQUIPOS = [
    "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
    "E.F.M CONCELLO DE BOIRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg"
   },
-  "descargado": "2026-12-30T06:25"
+  "descargado": "2026-12-31T10:54"
  },
  {
   "id": "benjamin-c",
@@ -10041,7 +10041,7 @@ const EQUIPOS = [
   ],
   "competicion": "Benjamin F-8 - Tercera Futgal · Santiago| Grupo 1>Fase Previa",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991195&codcompeticion=26991185",
-  "descargado": "2026-12-30T06:26"
+  "descargado": "2026-12-31T10:55"
  },
  {
   "id": "prebenjamin-a",
