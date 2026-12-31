@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-30T21:25";
+const ACTUALIZADO = "2026-12-31T02:43";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -3154,7 +3154,7 @@ const EQUIPOS = [
    "VICTORIA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000004135_victoriacfblanco.jpg",
    "ORZAN S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000881577_escudo_orzan.png"
   },
-  "descargado": "2026-12-29T23:39"
+  "descargado": "2026-12-31T02:42"
  },
  {
   "id": "femenino-b",
@@ -3603,7 +3603,7 @@ const EQUIPOS = [
    "VICTORIA F.C. \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000600738_Victoria_FC.jpg",
    "ESCOLA DE FUTBOL LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg"
   },
-  "descargado": "2026-12-30T06:25"
+  "descargado": "2026-12-31T02:43"
  },
  {
   "id": "juvenil-b",
@@ -4111,7 +4111,7 @@ const EQUIPOS = [
    "C.F. CIRE DE MELIDE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001634_Escudo_Cire.jpg",
    "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png"
   },
-  "descargado": "2026-12-30T06:25"
+  "descargado": "2026-12-31T02:43"
  },
  {
   "id": "juvenil-c",
@@ -7513,7 +7513,7 @@ const EQUIPOS = [
    "MILLADOIRO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000914349_escudo_milladoiro.jpg",
    "C.F. NOIA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001349346_escudo_noia1.png"
   },
-  "descargado": "2026-12-29T23:39"
+  "descargado": "2026-12-31T02:42"
  },
  {
   "id": "infantil-d",
@@ -9431,7 +9431,7 @@ const EQUIPOS = [
    "ATLETICO FATIMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png",
    "S.D. COMPOSTELA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001010839_logo___copia.jpg"
   },
-  "descargado": "2026-12-29T23:39"
+  "descargado": "2026-12-31T02:42"
  },
  {
   "id": "benjamin-b",
