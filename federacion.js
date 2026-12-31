@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-31T10:56";
+const ACTUALIZADO = "2026-12-31T18:46";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2714,7 +2714,7 @@ const EQUIPOS = [
    "AROSA S.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011661351_ESCUDO_AROSA_SC.png",
    "R.C. DEPORTIVO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001196017_ESCUDO_DEPOR.png"
   },
-  "descargado": "2026-12-30T21:24"
+  "descargado": "2026-12-31T18:46"
  },
  {
   "id": "femenino-a",
@@ -5618,7 +5618,7 @@ const EQUIPOS = [
    "S.D. NEGREIRA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001574_negreira.jpg",
    "AMIO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG"
   },
-  "descargado": "2026-12-30T15:10"
+  "descargado": "2026-12-31T18:45"
  },
  {
   "id": "cadete-c",
@@ -6070,7 +6070,7 @@ const EQUIPOS = [
    "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
    "CIDADE DE RIBEIRA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000932504_Escudo_Cidade_de_Ribeira_bis.jpg"
   },
-  "descargado": "2026-12-30T21:23"
+  "descargado": "2026-12-31T18:46"
  },
  {
   "id": "infantil-a",
@@ -8323,7 +8323,7 @@ const EQUIPOS = [
    "E.F. LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg",
    "C.D. CONXO SANTIAGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg"
   },
-  "descargado": "2026-12-30T15:11"
+  "descargado": "2026-12-31T18:45"
  },
  {
   "id": "alevin-b",
@@ -10287,7 +10287,7 @@ const EQUIPOS = [
    "C.D. CONXO SANTIAGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg",
    "S.R. CALO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001666392_escudo_cl__sico.png"
   },
-  "descargado": "2026-12-30T15:10"
+  "descargado": "2026-12-31T18:45"
  },
  {
   "id": "prebenjamin-b",
@@ -10480,6 +10480,6 @@ const EQUIPOS = [
   ],
   "competicion": "Prebenjamin - Segunda Futgal · Santiago| 1ª Fase - Grupo 1",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991936&codcompeticion=26991921",
-  "descargado": "2026-12-30T15:11"
+  "descargado": "2026-12-31T18:46"
  }
 ];
