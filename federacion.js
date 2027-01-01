@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2027-01-01T08:20";
+const ACTUALIZADO = "2027-01-01T17:26";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2150,7 +2150,7 @@ const EQUIPOS = [
     }
    }
   },
-  "descargado": "2026-12-31T10:56"
+  "descargado": "2027-01-01T17:25"
  },
  {
   "id": "juvenil-a",
@@ -5110,7 +5110,7 @@ const EQUIPOS = [
    "SALGUEIRIÑOS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001003381_escudo_salgue.jpg",
    "S.D. MONTEPORREIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934344_escudo_monteporreiro_web.png"
   },
-  "descargado": "2026-12-31T10:55"
+  "descargado": "2027-01-01T17:24"
  },
  {
   "id": "cadete-b",
@@ -5618,7 +5618,7 @@ const EQUIPOS = [
    "S.D. NEGREIRA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001574_negreira.jpg",
    "AMIO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG"
   },
-  "descargado": "2026-12-31T18:45"
+  "descargado": "2027-01-01T17:25"
  },
  {
   "id": "cadete-c",
@@ -7886,7 +7886,7 @@ const EQUIPOS = [
    "C.F. NOIA \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001349346_escudo_noia1.png",
    "BERTAMIRANS F.C. \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001606570_escudo_bertamirans__1_.png"
   },
-  "descargado": "2026-12-31T10:55"
+  "descargado": "2027-01-01T17:24"
  },
  {
   "id": "alevin-a",
@@ -8323,7 +8323,7 @@ const EQUIPOS = [
    "E.F. LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg",
    "C.D. CONXO SANTIAGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg"
   },
-  "descargado": "2026-12-31T18:45"
+  "descargado": "2027-01-01T17:26"
  },
  {
   "id": "alevin-b",
@@ -10041,7 +10041,7 @@ const EQUIPOS = [
   ],
   "competicion": "Benjamin F-8 - Tercera Futgal · Santiago| Grupo 1>Fase Previa",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991195&codcompeticion=26991185",
-  "descargado": "2026-12-31T10:55"
+  "descargado": "2027-01-01T17:25"
  },
  {
   "id": "prebenjamin-a",
