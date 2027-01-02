@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2027-01-02T13:46";
+const ACTUALIZADO = "2027-01-02T19:28";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -2058,7 +2058,7 @@ const EQUIPOS = [
    "Izan Piñeiro Mosconi": 24
   },
   "perfiles": {
-   "fecha": "2026-12-06T17:09",
+   "fecha": "2027-01-02T19:27",
    "jugadores": {
     "Alejandro Vila Santos": {
      "posicion": "Portero",
@@ -2074,7 +2074,7 @@ const EQUIPOS = [
     },
     "David Fernández Corral": {
      "posicion": "Defensa",
-     "edad": 19
+     "edad": 20
     },
     "Iago Martínez Iglesias": {
      "posicion": "Central",
@@ -2106,7 +2106,7 @@ const EQUIPOS = [
     },
     "Bruno Campos Castro": {
      "posicion": "Medio Centro",
-     "edad": 20
+     "edad": 21
     },
     "Diego Enjamio Carrillo": {
      "posicion": "Medio Centro",
@@ -2130,7 +2130,11 @@ const EQUIPOS = [
     },
     "Yago Insua Comesaña": {
      "posicion": "Extremo Derecho",
-     "edad": 22
+     "edad": 23
+    },
+    "Izan Piñeiro Mosconi": {
+     "posicion": "Delantero",
+     "edad": 17
     },
     "Juan Pablo Barros Campos": {
      "posicion": "Extremo Izquierdo",
@@ -2146,11 +2150,11 @@ const EQUIPOS = [
     },
     "Enrique Lorenzo González": {
      "posicion": "Extremo Izquierdo",
-     "edad": 20
+     "edad": 21
     }
    }
   },
-  "descargado": "2027-01-01T17:25"
+  "descargado": "2027-01-02T19:27"
  },
  {
   "id": "juvenil-a",
@@ -2714,7 +2718,7 @@ const EQUIPOS = [
    "AROSA S.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011661351_ESCUDO_AROSA_SC.png",
    "R.C. DEPORTIVO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001196017_ESCUDO_DEPOR.png"
   },
-  "descargado": "2027-01-01T23:37"
+  "descargado": "2027-01-02T19:28"
  },
  {
   "id": "femenino-a",
@@ -5618,7 +5622,7 @@ const EQUIPOS = [
    "S.D. NEGREIRA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001574_negreira.jpg",
    "AMIO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG"
   },
-  "descargado": "2027-01-01T17:25"
+  "descargado": "2027-01-02T19:27"
  },
  {
   "id": "cadete-c",
@@ -8323,7 +8327,7 @@ const EQUIPOS = [
    "E.F. LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg",
    "C.D. CONXO SANTIAGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg"
   },
-  "descargado": "2027-01-01T17:26"
+  "descargado": "2027-01-02T19:28"
  },
  {
   "id": "alevin-b",
@@ -10041,7 +10045,7 @@ const EQUIPOS = [
   ],
   "competicion": "Benjamin F-8 - Tercera Futgal · Santiago| Grupo 1>Fase Previa",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991195&codcompeticion=26991185",
-  "descargado": "2027-01-01T17:25"
+  "descargado": "2027-01-02T19:27"
  },
  {
   "id": "prebenjamin-a",
@@ -10287,7 +10291,7 @@ const EQUIPOS = [
    "C.D. CONXO SANTIAGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000727207_ESCUDO_CD_CONXO_SANTIAGO.jpg",
    "S.R. CALO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001666392_escudo_cl__sico.png"
   },
-  "descargado": "2027-01-01T23:37"
+  "descargado": "2027-01-02T19:28"
  },
  {
   "id": "prebenjamin-b",
