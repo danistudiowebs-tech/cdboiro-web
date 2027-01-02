@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2027-01-02T06:14";
+const ACTUALIZADO = "2027-01-02T13:46";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -4606,7 +4606,7 @@ const EQUIPOS = [
    "AMIO S.D. \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001073035_ESCUDO_RENOVADO_2021.PNG",
    "C.D. DODRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000888594_escudo_dodro.jpg"
   },
-  "descargado": "2027-01-01T08:20"
+  "descargado": "2027-01-02T13:45"
  },
  {
   "id": "cadete-a",
@@ -5110,7 +5110,7 @@ const EQUIPOS = [
    "SALGUEIRIÑOS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001003381_escudo_salgue.jpg",
    "S.D. MONTEPORREIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934344_escudo_monteporreiro_web.png"
   },
-  "descargado": "2027-01-01T17:24"
+  "descargado": "2027-01-02T13:45"
  },
  {
   "id": "cadete-b",
@@ -7886,7 +7886,7 @@ const EQUIPOS = [
    "C.F. NOIA \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001349346_escudo_noia1.png",
    "BERTAMIRANS F.C. \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001606570_escudo_bertamirans__1_.png"
   },
-  "descargado": "2027-01-01T17:24"
+  "descargado": "2027-01-02T13:46"
  },
  {
   "id": "alevin-a",
@@ -9431,7 +9431,7 @@ const EQUIPOS = [
    "ATLETICO FATIMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011656472_Escudo_Fatima_bo_2026_fondo_transparente.png",
    "S.D. COMPOSTELA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001010839_logo___copia.jpg"
   },
-  "descargado": "2027-01-01T08:19"
+  "descargado": "2027-01-02T13:44"
  },
  {
   "id": "benjamin-b",
@@ -9813,7 +9813,7 @@ const EQUIPOS = [
    "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png",
    "E.F.M CONCELLO DE BOIRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934497_escudo.jpg"
   },
-  "descargado": "2027-01-01T08:20"
+  "descargado": "2027-01-02T13:45"
  },
  {
   "id": "benjamin-c",
