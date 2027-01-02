@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2027-01-01T23:39";
+const ACTUALIZADO = "2027-01-02T06:14";
 const EQUIPOS = [
  {
   "id": "primer-equipo",
@@ -3154,7 +3154,7 @@ const EQUIPOS = [
    "VICTORIA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000004135_victoriacfblanco.jpg",
    "ORZAN S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000881577_escudo_orzan.png"
   },
-  "descargado": "2027-01-01T00:36"
+  "descargado": "2027-01-02T06:13"
  },
  {
   "id": "femenino-b",
@@ -3603,7 +3603,7 @@ const EQUIPOS = [
    "VICTORIA F.C. \"D\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000600738_Victoria_FC.jpg",
    "ESCOLA DE FUTBOL LALIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000902743_88B6F7FE_29E4_4005_93D3_257302162D5C.jpeg"
   },
-  "descargado": "2027-01-01T08:19"
+  "descargado": "2027-01-02T06:14"
  },
  {
   "id": "juvenil-b",
@@ -4111,7 +4111,7 @@ const EQUIPOS = [
    "C.F. CIRE DE MELIDE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001634_Escudo_Cire.jpg",
    "S.D. XUVENTÚ AGUIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001697225_ESCUDO_SD_XUVENTU_AGUI__O.png"
   },
-  "descargado": "2027-01-01T08:19"
+  "descargado": "2027-01-02T06:14"
  },
  {
   "id": "juvenil-c",
@@ -7513,7 +7513,7 @@ const EQUIPOS = [
    "MILLADOIRO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000914349_escudo_milladoiro.jpg",
    "C.F. NOIA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001349346_escudo_noia1.png"
   },
-  "descargado": "2027-01-01T00:36"
+  "descargado": "2027-01-02T06:13"
  },
  {
   "id": "infantil-d",
@@ -8764,7 +8764,7 @@ const EQUIPOS = [
    "CARREIRA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000806424_IMG_20190717_160949.jpg",
    "ULLA PONTECESURES C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000276_ULLA_CF.jpg"
   },
-  "descargado": "2027-01-01T00:35"
+  "descargado": "2027-01-02T06:13"
  },
  {
   "id": "alevin-c",
@@ -8994,7 +8994,7 @@ const EQUIPOS = [
   ],
   "competicion": "Alevin F-7 - Tercera Futgal · Santiago| Grupo 1>Fase Previa",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26991649&codcompeticion=26991642",
-  "descargado": "2027-01-01T00:35"
+  "descargado": "2027-01-02T06:13"
  },
  {
   "id": "benjamin-a",
